@@ -1,10 +1,10 @@
-const CACHE_NAME = 'secupoche-pwa-v3';
+const CACHE_NAME = 'secupoche-pwa-v4';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) =>
-      cache.addAll(['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './apple-touch-icon.png'])
+      cache.addAll(['./manifest.json', './icon-192.png', './icon-512.png', './apple-touch-icon.png'])
     ).catch(() => {})
   );
 });
@@ -23,10 +23,15 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(req.url);
 
-  // Network-first for live feeds snapshot & external APIs so alerts stay fresh
-  if (url.pathname.endsWith('feeds-snapshot.json') || url.origin !== self.location.origin) {
+  // Network-first for HTML pages, feeds snapshot, and external APIs so iPhone PWA always gets updates immediately
+  const isHtmlNav =
+    req.mode === 'navigate' ||
+    url.pathname.endsWith('/') ||
+    url.pathname.endsWith('.html');
+
+  if (isHtmlNav || url.pathname.endsWith('feeds-snapshot.json') || url.origin !== self.location.origin) {
     event.respondWith(
-      fetch(req)
+      fetch(req, { cache: isHtmlNav ? 'no-cache' : 'default' })
         .then((res) => {
           if (res && res.status === 200 && url.origin === self.location.origin) {
             const copy = res.clone();
@@ -39,20 +44,17 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Cache-first with background refresh for app shell & static assets (works offline on iPhone)
+  // Cache-first for hashed JS/font/icon assets (works offline on iPhone)
   event.respondWith(
     caches.match(req).then((cached) => {
-      const networkFetch = fetch(req)
-        .then((res) => {
-          if (res && res.status === 200) {
-            const copy = res.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put(req, copy));
-          }
-          return res;
-        })
-        .catch(() => cached);
-
-      return cached || networkFetch;
+      if (cached) return cached;
+      return fetch(req).then((res) => {
+        if (res && res.status === 200) {
+          const copy = res.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(req, copy));
+        }
+        return res;
+      });
     })
   );
 });

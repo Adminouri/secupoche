@@ -1,17 +1,29 @@
 {
   "expo": {
-    "name": "secupoche",
+    "name": "SecuPoche",
     "slug": "secupoche",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "dark",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.secupoche.ios",
+      "infoPlist": {
+        "UIBackgroundModes": [
+          "fetch",
+          "processing"
+        ],
+        "BGTaskSchedulerPermittedIdentifiers": [
+          "com.secupoche.ios.refresh"
+        ],
+        "NSUserTrackingUsageDescription": "SecuPoche fonctionne 100% localement et ne suit pas votre activité."
+      }
     },
     "android": {
+      "package": "com.secupoche.app",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#0B1220",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
@@ -19,7 +31,18 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
-    }
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "color": "#38BDF8"
+        }
+      ],
+      "expo-background-task",
+      "expo-secure-store"
+    ]
   }
 }

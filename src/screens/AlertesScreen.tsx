@@ -5,6 +5,7 @@ import {
   FlatList,
   Linking,
   Modal,
+  Platform,
   Pressable,
   RefreshControl,
   ScrollView,
@@ -14,6 +15,7 @@ import {
   TextInput,
   View,
 } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 import { COLORS, SEVERITY_META } from '../theme/colors';
 import { SecurityAlert } from '../types';
 import { formatRelativeFrenchDate } from '../utils/plainFrench';
@@ -290,19 +292,28 @@ export function AlertesScreen({
         }
       />
 
-      {/* Detail Modal */}
-      <Modal
-        visible={Boolean(selected)}
-        animationType="slide"
-        presentationStyle="pageSheet"
-        onRequestClose={() => setSelected(null)}
-      >
-        {selected && (
+      {/* Detail View: in-container on web PWA (respects iPhone safe area), native pageSheet Modal on iOS/Android */}
+      {selected && (() => {
+        const detailContent = (
           <View style={styles.modalContainer}>
             <View style={styles.modalHeader}>
-              <Text style={styles.modalHeaderTitle}>Détail de l’alerte</Text>
-              <Pressable onPress={() => setSelected(null)} style={styles.closeBtn}>
-                <Ionicons name="close" size={22} color={COLORS.text} />
+              <Pressable
+                onPress={() => setSelected(null)}
+                style={styles.backBtn}
+                hitSlop={10}
+                accessibilityLabel="Retour aux alertes"
+              >
+                <Ionicons name="chevron-back" size={22} color={COLORS.primary} />
+                <Text style={styles.backBtnText}>Retour</Text>
+              </Pressable>
+              <Text style={styles.modalHeaderTitle}>Détail</Text>
+              <Pressable
+                onPress={() => setSelected(null)}
+                style={styles.closeBtn}
+                hitSlop={10}
+                accessibilityLabel="Fermer"
+              >
+                <Ionicons name="close" size={20} color={COLORS.text} />
               </Pressable>
             </View>
 
@@ -403,10 +414,35 @@ export function AlertesScreen({
                   </Pressable>
                 )}
               </View>
+
+              <Pressable
+                style={styles.bottomBackBtn}
+                onPress={() => setSelected(null)}
+              >
+                <Ionicons name="arrow-back" size={18} color={COLORS.primary} />
+                <Text style={styles.bottomBackText}>Retour à la liste des alertes</Text>
+              </Pressable>
             </ScrollView>
           </View>
-        )}
-      </Modal>
+        );
+
+        if (Platform.OS === 'web') {
+          return <View style={styles.webOverlay}>{detailContent}</View>;
+        }
+
+        return (
+          <Modal
+            visible
+            animationType="slide"
+            presentationStyle="pageSheet"
+            onRequestClose={() => setSelected(null)}
+          >
+            <SafeAreaView style={styles.modalContainer} edges={['top', 'bottom']}>
+              {detailContent}
+            </SafeAreaView>
+          </Modal>
+        );
+      })()}
     </View>
   );
 }
@@ -531,18 +567,37 @@ const styles = StyleSheet.create({
   emptyBox: { alignItems: 'center', paddingVertical: 50, paddingHorizontal: 24 },
   emptyTitle: { fontSize: 16, fontWeight: '700', color: COLORS.text, marginTop: 10 },
   emptySub: { fontSize: 13, color: COLORS.textSecondary, textAlign: 'center', marginTop: 6 },
+  webOverlay: {
+    position: 'absolute',
+    top: 0,
+    left: 0,
+    right: 0,
+    bottom: 0,
+    backgroundColor: COLORS.bg,
+    zIndex: 20,
+  },
   modalContainer: { flex: 1, backgroundColor: COLORS.bg },
   modalHeader: {
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    paddingHorizontal: 18,
-    paddingTop: 16,
+    paddingHorizontal: 14,
+    paddingTop: 12,
     paddingBottom: 12,
     borderBottomWidth: 1,
     borderBottomColor: COLORS.border,
   },
-  modalHeaderTitle: { fontSize: 17, fontWeight: '700', color: COLORS.text },
+  backBtn: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 2,
+    paddingVertical: 6,
+    paddingHorizontal: 6,
+    borderRadius: 10,
+    backgroundColor: COLORS.primarySoft,
+  },
+  backBtnText: { fontSize: 14, fontWeight: '700', color: COLORS.primary },
+  modalHeaderTitle: { fontSize: 16, fontWeight: '700', color: COLORS.text },
   closeBtn: {
     width: 34,
     height: 34,
@@ -621,4 +676,15 @@ const styles = StyleSheet.create({
     paddingVertical: 13,
   },
   primaryBtnText: { fontSize: 14, fontWeight: '800', color: '#06121F' },
+  bottomBackBtn: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: 8,
+    paddingVertical: 12,
+    borderRadius: 12,
+    backgroundColor: COLORS.primarySoft,
+    marginTop: 4,
+  },
+  bottomBackText: { fontSize: 14, fontWeight: '700', color: COLORS.primary },
 });

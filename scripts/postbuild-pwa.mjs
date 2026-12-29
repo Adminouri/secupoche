@@ -46,6 +46,7 @@ const pwaHeadTags = `
     body {
       padding-top: env(safe-area-inset-top);
       padding-bottom: env(safe-area-inset-bottom);
+      box-sizing: border-box;
     }
   </style>
 `;

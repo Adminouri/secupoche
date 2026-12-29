@@ -1,4 +1,4 @@
-const CACHE_NAME = 'secupoche-pwa-v2';
+const CACHE_NAME = 'secupoche-pwa-v3';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();

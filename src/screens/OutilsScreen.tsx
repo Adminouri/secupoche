@@ -4,6 +4,7 @@ import React, { useMemo, useState } from 'react';
 import {
   ActivityIndicator,
   Modal,
+  Platform,
   Pressable,
   ScrollView,
   StyleSheet,
@@ -11,6 +12,7 @@ import {
   TextInput,
   View,
 } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 import {
   OsintProviderResult,
   runOsintLookup,
@@ -401,18 +403,25 @@ export function OutilsScreen({ osintKeys }: Props) {
         )}
       </ScrollView>
 
-      {/* Active Tool Modal */}
-      <Modal
-        visible={Boolean(activeTool)}
-        animationType="slide"
-        presentationStyle="pageSheet"
-        onRequestClose={() => setActiveTool(null)}
-      >
+      {/* Active Tool View: in-container on web PWA (respects iPhone safe area), native Modal on iOS/Android */}
+      {activeTool && (() => {
+        const toolContent = (
         <View style={styles.modalContainer}>
           <View style={styles.modalHeader}>
-            <Text style={styles.modalTitle}>{activeToolDef?.title}</Text>
-            <Pressable style={styles.closeBtn} onPress={() => setActiveTool(null)}>
-              <Ionicons name="close" size={22} color={COLORS.text} />
+            <Pressable
+              style={styles.backBtn}
+              onPress={() => setActiveTool(null)}
+              hitSlop={10}
+              accessibilityLabel="Retour aux outils"
+            >
+              <Ionicons name="chevron-back" size={22} color={COLORS.primary} />
+              <Text style={styles.backBtnText}>Retour</Text>
+            </Pressable>
+            <Text style={styles.modalTitle} numberOfLines={1}>
+              {activeToolDef?.title}
+            </Text>
+            <Pressable style={styles.closeBtn} onPress={() => setActiveTool(null)} hitSlop={10}>
+              <Ionicons name="close" size={20} color={COLORS.text} />
             </Pressable>
           </View>
 
@@ -969,9 +978,34 @@ export function OutilsScreen({ osintKeys }: Props) {
                 })}
               </View>
             )}
+            <Pressable
+              style={styles.bottomBackBtn}
+              onPress={() => setActiveTool(null)}
+            >
+              <Ionicons name="arrow-back" size={18} color={COLORS.primary} />
+              <Text style={styles.bottomBackText}>Retour aux outils</Text>
+            </Pressable>
           </ScrollView>
         </View>
-      </Modal>
+        );
+
+        if (Platform.OS === 'web') {
+          return <View style={styles.webOverlay}>{toolContent}</View>;
+        }
+
+        return (
+          <Modal
+            visible
+            animationType="slide"
+            presentationStyle="pageSheet"
+            onRequestClose={() => setActiveTool(null)}
+          >
+            <SafeAreaView style={styles.modalContainer} edges={['top', 'bottom']}>
+              {toolContent}
+            </SafeAreaView>
+          </Modal>
+        );
+      })()}
     </View>
   );
 }
@@ -1006,18 +1040,38 @@ const styles = StyleSheet.create({
   toolTextCol: { flex: 1 },
   toolTitle: { fontSize: 15, fontWeight: '700', color: COLORS.text },
   toolSub: { fontSize: 12.5, color: COLORS.textSecondary, marginTop: 2, lineHeight: 17 },
+  webOverlay: {
+    position: 'absolute',
+    top: 0,
+    left: 0,
+    right: 0,
+    bottom: 0,
+    backgroundColor: COLORS.bg,
+    zIndex: 20,
+  },
   modalContainer: { flex: 1, backgroundColor: COLORS.bg },
   modalHeader: {
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    paddingHorizontal: 18,
-    paddingTop: 16,
+    gap: 8,
+    paddingHorizontal: 14,
+    paddingTop: 12,
     paddingBottom: 12,
     borderBottomWidth: 1,
     borderBottomColor: COLORS.border,
   },
-  modalTitle: { fontSize: 18, fontWeight: '800', color: COLORS.text },
+  backBtn: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 2,
+    paddingVertical: 6,
+    paddingHorizontal: 6,
+    borderRadius: 10,
+    backgroundColor: COLORS.primarySoft,
+  },
+  backBtnText: { fontSize: 14, fontWeight: '700', color: COLORS.primary },
+  modalTitle: { flex: 1, fontSize: 15.5, fontWeight: '800', color: COLORS.text, textAlign: 'center' },
   closeBtn: {
     width: 34,
     height: 34,
@@ -1026,6 +1080,17 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
+  bottomBackBtn: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: 8,
+    paddingVertical: 12,
+    borderRadius: 12,
+    backgroundColor: COLORS.primarySoft,
+    marginTop: 18,
+  },
+  bottomBackText: { fontSize: 14, fontWeight: '700', color: COLORS.primary },
   toastBar: {
     flexDirection: 'row',
     alignItems: 'center',

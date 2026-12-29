@@ -9,18 +9,27 @@ Application **100% locale sur votre iPhone** pour :
 
 ## 📱 Comment installer et lancer SecuPoche sur votre iPhone
 
-### Option 1 : Le plus rapide (2 minutes, sans Mac) — avec **Expo Go**
+### ⭐ Option A : Icône directe sur l'écran d'accueil iPhone (24h/24, même PC éteint)
+1. Sur GitHub (`https://github.com/Adminouri/secupoche`) :
+   - **Settings → General → Danger Zone → Change visibility** → passez le dépôt en **Public** (nécessaire pour GitHub Pages gratuit).
+   - **Settings → Pages → Build and deployment → Source** → choisissez **GitHub Actions**.
+2. Attendez ~1 minute (le workflow **Deploy SecuPoche iPhone PWA** déploie l'app et actualise automatiquement les 5 sources toutes les 2 heures).
+3. Sur votre **iPhone**, ouvrez **`https://adminouri.github.io/secupoche/`** dans **Safari**.
+4. Touchez **Partager** (carré avec flèche vers le haut) → **« Sur l'écran d'accueil »** → **Ajouter**.
+5. L'icône **SecuPoche** est maintenant sur votre iPhone, plein écran, utilisable même hors-ligne et sans jamais allumer votre ordinateur !
+
+---
+
+### Option B : Avec votre ordinateur — avec **Expo Go**
 1. Sur votre **iPhone**, installez l'application gratuite **Expo Go** depuis l'App Store.
 2. Sur votre ordinateur (Windows, Mac ou Linux), ouvrez un terminal dans le dossier `secupoche` et lancez :
    ```bash
    npm install
-   npx expo start
+   npx expo start --tunnel
    ```
 3. Scannez le **QR Code** affiché avec l'appareil photo de votre iPhone.
 4. L'application **SecuPoche** s'ouvre directement sur votre iPhone !
 5. Allez dans **Réglages** → appuyez sur **Envoyer une notification de test** pour autoriser les notifications iOS.
-
-> 💡 Si votre ordinateur et votre iPhone ne sont pas sur le même Wi-Fi, utilisez `npx expo start --tunnel`.
 
 ---
 

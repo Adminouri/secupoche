@@ -1,0 +1,1840 @@
+{
+  "generatedAt": "2026-12-29T16:15:11.496Z",
+  "succeededSources": [
+    "CISA KEV",
+    "Salesforce Trust",
+    "Salesforce CVE",
+    "CERT-FR",
+    "NVD / CVE"
+  ],
+  "failedSources": [],
+  "alerts": [
+    {
+      "id": "kev_CVE-2026-152654",
+      "source": "cisa_kev",
+      "sourceLabel": "CISA KEV (Attaquée)",
+      "title": "CVE-2026-152654 · SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "cveId": "CVE-2026-152654",
+      "simpleSummary": "Attention : cette faille est déjà utilisée par des pirates en ce moment. Un attaquant peut entrer dans SonicWall SMA1000 Appliances sans connaître le mot de passe ni avoir le droit d'accès.",
+      "whatToDo": [
+        "Action officielle recommandée : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Appliquez le correctif immédiatement.",
+        "Activez la double authentification (MFA) partout où c’est possible.",
+        "Vérifiez l’historique des connexions récentes pour repérer un accès inconnu."
+      ],
+      "technicalDetails": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "SonicWall SMA1000 Appliances",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
+    },
+    {
+      "id": "kev_CVE-2026-139968",
+      "source": "cisa_kev",
+      "sourceLabel": "CISA KEV (Attaquée)",
+      "title": "CVE-2026-139968 · Six Apart Movable Type Code Injection Vulnerability",
+      "cveId": "CVE-2026-139968",
+      "simpleSummary": "Attention : cette faille est déjà utilisée par des pirates en ce moment. Un attaquant peut entrer dans Six Apart Movable Type sans connaître le mot de passe ni avoir le droit d'accès.",
+      "whatToDo": [
+        "Action officielle recommandée : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Appliquez le correctif immédiatement.",
+        "Activez la double authentification (MFA) partout où c’est possible.",
+        "Vérifiez l’historique des connexions récentes pour repérer un accès inconnu."
+      ],
+      "technicalDetails": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "Six Apart Movable Type",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968"
+    },
+    {
+      "id": "kev_CVE-2026-155261",
+      "source": "cisa_kev",
+      "sourceLabel": "CISA KEV (Attaquée)",
+      "title": "CVE-2026-155261 · Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+      "cveId": "CVE-2026-155261",
+      "simpleSummary": "Attention : cette faille est déjà utilisée par des pirates en ce moment. Un attaquant peut entrer dans Rocket Software Rocket Terminal Emulator sans connaître le mot de passe ni avoir le droit d'accès.",
+      "whatToDo": [
+        "Action officielle recommandée : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Appliquez le correctif immédiatement.",
+        "Activez la double authentification (MFA) partout où c’est possible.",
+        "Vérifiez l’historique des connexions récentes pour repérer un accès inconnu."
+      ],
+      "technicalDetails": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "Rocket Software Rocket Terminal Emulator",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261"
+    },
+    {
+      "id": "kev_CVE-2026-156442",
+      "source": "cisa_kev",
+      "sourceLabel": "CISA KEV (Attaquée)",
+      "title": "CVE-2026-156442 · Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "cveId": "CVE-2026-156442",
+      "simpleSummary": "Cette faille est déjà attaquée activement sur Internet. Une faille de sécurité a été découverte sur Quantum CatDV. Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Action officielle recommandée : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Vérifiez si Quantum CatDV est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "Quantum CatDV",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
+    },
+    {
+      "id": "kev_CVE-2026-156441",
+      "source": "cisa_kev",
+      "sourceLabel": "CISA KEV (Attaquée)",
+      "title": "CVE-2026-156441 · Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "cveId": "CVE-2026-156441",
+      "simpleSummary": "Attention : cette faille est déjà utilisée par des pirates en ce moment. Un attaquant peut entrer dans Quantum CatDV sans connaître le mot de passe ni avoir le droit d'accès.",
+      "whatToDo": [
+        "Action officielle recommandée : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Appliquez le correctif immédiatement.",
+        "Activez la double authentification (MFA) partout où c’est possible.",
+        "Vérifiez l’historique des connexions récentes pour repérer un accès inconnu."
+      ],
+      "technicalDetails": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "Quantum CatDV",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
+    },
+    {
+      "id": "kev_CVE-2026-125615",
+      "source": "cisa_kev",
+      "sourceLabel": "CISA KEV (Attaquée)",
+      "title": "CVE-2026-125615 · Six Apart Movable Type OS Command Injection Vulnerability",
+      "cveId": "CVE-2026-125615",
+      "simpleSummary": "Attention : cette faille est déjà utilisée par des pirates en ce moment. Un pirate peut lancer des commandes à distance sur Six Apart Movable Type sans autorisation, et potentiellement prendre le contrôle du système.",
+      "whatToDo": [
+        "Action officielle recommandée : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Installez la mise à jour officielle en priorité absolue.",
+        "Vérifiez si ce service est exposé directement sur Internet et limitez son accès (pare-feu / VPN).",
+        "Surveillez les connexions ou programmes inhabituels lancés sur la machine."
+      ],
+      "technicalDetails": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "Six Apart Movable Type",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+    },
+    {
+      "id": "kev_CVE-2026-144980",
+      "source": "cisa_kev",
+      "sourceLabel": "CISA KEV (Attaquée)",
+      "title": "CVE-2026-144980 · Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "cveId": "CVE-2026-144980",
+      "simpleSummary": "Attention : cette faille est déjà utilisée par des pirates en ce moment. Un attaquant peut entrer dans Six Apart Movable Type sans connaître le mot de passe ni avoir le droit d'accès.",
+      "whatToDo": [
+        "Action officielle recommandée : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Appliquez le correctif immédiatement.",
+        "Activez la double authentification (MFA) partout où c’est possible.",
+        "Vérifiez l’historique des connexions récentes pour repérer un accès inconnu."
+      ],
+      "technicalDetails": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "Six Apart Movable Type",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980"
+    },
+    {
+      "id": "kev_CVE-2026-138442",
+      "source": "cisa_kev",
+      "sourceLabel": "CISA KEV (Attaquée)",
+      "title": "CVE-2026-138442 · ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "cveId": "CVE-2026-138442",
+      "simpleSummary": "Attention : cette faille est déjà utilisée par des pirates en ce moment. Un pirate peut lancer des commandes à distance sur ServiceNow ServiceNow AI Platform sans autorisation, et potentiellement prendre le contrôle du système.",
+      "whatToDo": [
+        "Action officielle recommandée : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Installez la mise à jour officielle en priorité absolue.",
+        "Vérifiez si ce service est exposé directement sur Internet et limitez son accès (pare-feu / VPN).",
+        "Surveillez les connexions ou programmes inhabituels lancés sur la machine."
+      ],
+      "technicalDetails": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "ServiceNow ServiceNow AI Platform",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
+    },
+    {
+      "id": "kev_CVE-2026-145459",
+      "source": "cisa_kev",
+      "sourceLabel": "CISA KEV (Attaquée)",
+      "title": "CVE-2026-145459 · Apple iOS and iPadOS SQL Injection Vulnerability",
+      "cveId": "CVE-2026-145459",
+      "simpleSummary": "Attention : cette faille est déjà utilisée par des pirates en ce moment. Un pirate peut lancer des commandes à distance sur Apple iOS and iPadOS sans autorisation, et potentiellement prendre le contrôle du système.",
+      "whatToDo": [
+        "Action officielle recommandée : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Installez la mise à jour officielle en priorité absolue.",
+        "Vérifiez si ce service est exposé directement sur Internet et limitez son accès (pare-feu / VPN).",
+        "Surveillez les connexions ou programmes inhabituels lancés sur la machine."
+      ],
+      "technicalDetails": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "Apple iOS and iPadOS",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
+    },
+    {
+      "id": "nvd_cve_CVE-2026-108370",
+      "source": "nvd_cve",
+      "sourceLabel": "NVD / CVE",
+      "title": "CVE-2026-108370 · Prise de contrôle à distance",
+      "cveId": "CVE-2026-108370",
+      "simpleSummary": "Un pirate peut lancer des commandes à distance sur IBM TRIRIGA Application Platform 5.0 sans autorisation, et potentiellement prendre le contrôle du système.",
+      "whatToDo": [
+        "Installez la mise à jour officielle en priorité absolue.",
+        "Vérifiez si ce service est exposé directement sur Internet et limitez son accès (pare-feu / VPN).",
+        "Surveillez les connexions ou programmes inhabituels lancés sur la machine."
+      ],
+      "technicalDetails": "IBM TRIRIGA Application Platform 5.0.0 through 5.0.10 could allow a remote unauthenticated attacker to execute arbitrary code on the system due to the deserialization of untrusted data.",
+      "severity": "critical",
+      "cvssScore": 9.8,
+      "isSalesforce": false,
+      "product": "IBM TRIRIGA Application Platform 5.0",
+      "publishedAt": "2026-12-20T20:14:21.467",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108370"
+    },
+    {
+      "id": "nvd_cve_CVE-2026-108369",
+      "source": "nvd_cve",
+      "sourceLabel": "NVD / CVE",
+      "title": "CVE-2026-108369 · Faille logicielle",
+      "cveId": "CVE-2026-108369",
+      "simpleSummary": "Une faille de sécurité a été découverte sur IBM TRIRIGA Application Platform 5.0. Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si IBM TRIRIGA Application Platform 5.0 est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "IBM TRIRIGA Application Platform 5.0.0 through 5.0.10 could allow a remote attacker to obtain sensitive information due to improper authentication.",
+      "severity": "high",
+      "cvssScore": 7.5,
+      "isSalesforce": false,
+      "product": "IBM TRIRIGA Application Platform 5.0",
+      "publishedAt": "2026-12-20T20:14:21.280",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108369"
+    },
+    {
+      "id": "nvd_cve_CVE-2026-107741",
+      "source": "nvd_cve",
+      "sourceLabel": "NVD / CVE",
+      "title": "CVE-2026-107741 · Faille logicielle",
+      "cveId": "CVE-2026-107741",
+      "simpleSummary": "Une faille de sécurité a été découverte sur The Search. Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si The Search est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Planifiez la mise à jour lors de votre prochaine maintenance."
+      ],
+      "technicalDetails": "The Search & Replace WordPress plugin before 3.2.5 does not verify the origin of the database backup files it serves for download and names them identically for every site of a multisite network, allowing an administrator of one subsite to download another site's database backup, including the password hashes of all network users.",
+      "severity": "medium",
+      "cvssScore": 4.4,
+      "isSalesforce": false,
+      "product": "The Search",
+      "publishedAt": "2026-12-20T20:13:46.827",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107741"
+    },
+    {
+      "id": "nvd_cve_CVE-2026-107499",
+      "source": "nvd_cve",
+      "sourceLabel": "NVD / CVE",
+      "title": "CVE-2026-107499 · Contournement de connexion",
+      "cveId": "CVE-2026-107499",
+      "simpleSummary": "Un attaquant peut entrer dans The Drag and Drop Multiple File Uplo sans connaître le mot de passe ni avoir le droit d'accès.",
+      "whatToDo": [
+        "Appliquez le correctif immédiatement.",
+        "Activez la double authentification (MFA) partout où c’est possible.",
+        "Vérifiez l’historique des connexions récentes pour repérer un accès inconnu."
+      ],
+      "technicalDetails": "The Drag and Drop Multiple File Upload for Contact Form 7 WordPress plugin before 1.4.2 does not adequately restrict the file types that can be uploaded through one of its upload modes, relying on an incomplete blacklist of file extensions, which makes it possible for unauthenticated attackers to upload a file that the browser renders as active content from the site's own origin, leading to Stored Cross-Site Scripting that executes in the session of a logged-in user, such as an administrator, who opens it.",
+      "severity": "high",
+      "cvssScore": 7.5,
+      "isSalesforce": false,
+      "product": "The Drag and Drop Multiple File Uplo",
+      "publishedAt": "2026-12-20T20:13:29.887",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107499"
+    },
+    {
+      "id": "nvd_cve_CVE-2026-107374",
+      "source": "nvd_cve",
+      "sourceLabel": "NVD / CVE",
+      "title": "CVE-2026-107374 · Faille logicielle",
+      "cveId": "CVE-2026-107374",
+      "simpleSummary": "Une faille de sécurité a été découverte sur IBM TRIRIGA Application Platform 5.0. Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si IBM TRIRIGA Application Platform 5.0 est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "IBM TRIRIGA Application Platform 5.0.0 through 5.0.10 could allow a remote authenticated attacker to read and write arbitrary files due to improper limitation of a pathname to a restricted directory.",
+      "severity": "high",
+      "cvssScore": 8.8,
+      "isSalesforce": false,
+      "product": "IBM TRIRIGA Application Platform 5.0",
+      "publishedAt": "2026-12-20T20:13:20.587",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107374"
+    },
+    {
+      "id": "nvd_cve_CVE-2026-107236",
+      "source": "nvd_cve",
+      "sourceLabel": "NVD / CVE",
+      "title": "CVE-2026-107236 · Prise de contrôle à distance",
+      "cveId": "CVE-2026-107236",
+      "simpleSummary": "Un pirate peut lancer des commandes à distance sur The Backup and Staging by WP Time Ca sans autorisation, et potentiellement prendre le contrôle du système.",
+      "whatToDo": [
+        "Installez la mise à jour officielle en priorité absolue.",
+        "Vérifiez si ce service est exposé directement sur Internet et limitez son accès (pare-feu / VPN).",
+        "Surveillez les connexions ou programmes inhabituels lancés sur la machine."
+      ],
+      "technicalDetails": "The Backup and Staging by WP Time Capsule WordPress plugin before 1.22.30 does not prevent unauthenticated access to a restore helper it copies into the web root during a restore, and it builds a PHP configuration file from unsanitised request input which it then includes, allowing unauthenticated attackers to execute arbitrary code on sites where a restore has been performed.",
+      "severity": "high",
+      "cvssScore": 8.1,
+      "isSalesforce": false,
+      "product": "The Backup and Staging by WP Time Ca",
+      "publishedAt": "2026-12-20T20:13:09.067",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107236"
+    },
+    {
+      "id": "nvd_cve_CVE-2026-106467",
+      "source": "nvd_cve",
+      "sourceLabel": "NVD / CVE",
+      "title": "CVE-2026-106467 · Faille logicielle",
+      "cveId": "CVE-2026-106467",
+      "simpleSummary": "Une faille de sécurité a été découverte sur The Code Snippets WordPress plugin b. Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si The Code Snippets WordPress plugin b est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Planifiez la mise à jour lors de votre prochaine maintenance."
+      ],
+      "technicalDetails": "The Code Snippets WordPress plugin before 4.2.0 does not check whether the author of a post is allowed to manage snippets before rendering a snippet's source code through its shortcodes, allowing users with a role as low as Contributor to read the code of any snippet, including inactive ones and, on multisite, network-wide ones.",
+      "severity": "low",
+      "cvssScore": 2.7,
+      "isSalesforce": false,
+      "product": "The Code Snippets WordPress plugin b",
+      "publishedAt": "2026-12-20T20:12:37.133",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-106467"
+    },
+    {
+      "id": "nvd_cve_CVE-2026-105462",
+      "source": "nvd_cve",
+      "sourceLabel": "NVD / CVE",
+      "title": "CVE-2026-105462 · Piège dans le navigateur (XSS)",
+      "cveId": "CVE-2026-105462",
+      "simpleSummary": "Un pirate peut injecter un faux script dans une page de IBM Sterling File Gateway 6.2.1.0 th pour voler la session d'un utilisateur connecté.",
+      "whatToDo": [
+        "Installez la mise à jour du logiciel ou du composant web.",
+        "Ne cliquez pas sur des liens suspects menant vers cette application."
+      ],
+      "technicalDetails": "IBM Sterling File Gateway 6.2.1.0 through 6.2.1.2_1 and 6.2.2.0 through 6.2.2.2, and IBM Sterling B2B Integrator 6.2.1.0 through 6.2.1.2_1 and 6.2.2.0 through 6.2.2.2 are vulnerable to persistent cross-site scripting.",
+      "severity": "high",
+      "cvssScore": 7.2,
+      "isSalesforce": false,
+      "product": "IBM Sterling File Gateway 6.2.1.0 th",
+      "publishedAt": "2026-12-20T20:11:11.770",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105462"
+    },
+    {
+      "id": "nvd_cve_CVE-2026-105395",
+      "source": "nvd_cve",
+      "sourceLabel": "NVD / CVE",
+      "title": "CVE-2026-105395 · Contournement de connexion",
+      "cveId": "CVE-2026-105395",
+      "simpleSummary": "Un attaquant peut entrer dans The Asset CleanUp sans connaître le mot de passe ni avoir le droit d'accès.",
+      "whatToDo": [
+        "Appliquez le correctif immédiatement.",
+        "Activez la double authentification (MFA) partout où c’est possible.",
+        "Vérifiez l’historique des connexions récentes pour repérer un accès inconnu."
+      ],
+      "technicalDetails": "The Asset CleanUp: Page Speed Booster WordPress plugin before 1.4.0.7 does not prevent user-submitted content from containing an internal marker string that it later searches for and strips from the whole rendered page, allowing unauthenticated users to remove legitimate page content for all visitors.",
+      "severity": "low",
+      "cvssScore": 3.7,
+      "isSalesforce": false,
+      "product": "The Asset CleanUp",
+      "publishedAt": "2026-12-20T20:11:07.617",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105395"
+    },
+    {
+      "id": "nvd_cve_CVE-2026-105393",
+      "source": "nvd_cve",
+      "sourceLabel": "NVD / CVE",
+      "title": "CVE-2026-105393 · Contournement de connexion",
+      "cveId": "CVE-2026-105393",
+      "simpleSummary": "Un attaquant peut entrer dans The Asset CleanUp sans connaître le mot de passe ni avoir le droit d'accès.",
+      "whatToDo": [
+        "Appliquez le correctif immédiatement.",
+        "Activez la double authentification (MFA) partout où c’est possible.",
+        "Vérifiez l’historique des connexions récentes pour repérer un accès inconnu."
+      ],
+      "technicalDetails": "The Asset CleanUp: Page Speed Booster WordPress plugin before 1.4.0.7 does not escape a user-supplied asset handle before reflecting it into an admin-bar menu that is rendered as raw HTML, allowing unauthenticated attackers to run arbitrary web scripts in the session of a high privilege user, such as an administrator, who is tricked into opening a crafted link.",
+      "severity": "high",
+      "cvssScore": 7.1,
+      "isSalesforce": false,
+      "product": "The Asset CleanUp",
+      "publishedAt": "2026-12-20T20:11:07.420",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105393"
+    },
+    {
+      "id": "nvd_cve_CVE-2026-105202",
+      "source": "nvd_cve",
+      "sourceLabel": "NVD / CVE",
+      "title": "CVE-2026-105202 · Faille logicielle",
+      "cveId": "CVE-2026-105202",
+      "simpleSummary": "Une faille de sécurité a été découverte sur The ERP. Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si The ERP est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Planifiez la mise à jour lors de votre prochaine maintenance."
+      ],
+      "technicalDetails": "The ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce WordPress plugin before 2.0.0 does not perform capability or ownership checks before returning employee HR records, allowing any authenticated user holding its low-privilege staff role to read other employees' salary history and personal data by enumerating record identifiers.",
+      "severity": "low",
+      "cvssScore": 2.7,
+      "isSalesforce": false,
+      "product": "The ERP",
+      "publishedAt": "2026-12-20T20:10:52.617",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105202"
+    },
+    {
+      "id": "nvd_cve_CVE-2026-105201",
+      "source": "nvd_cve",
+      "sourceLabel": "NVD / CVE",
+      "title": "CVE-2026-105201 · Faille logicielle",
+      "cveId": "CVE-2026-105201",
+      "simpleSummary": "Une faille de sécurité a été découverte sur The ERP. Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si The ERP est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Planifiez la mise à jour lors de votre prochaine maintenance."
+      ],
+      "technicalDetails": "The ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce WordPress plugin before 2.0.0 does not sanitise or escape a transaction field submitted through its accounting REST API before storing it and rendering it back in the accounting views, allowing users with the ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce WordPress plugin before 2.0.0's Accounting Manager role to inject arbitrary web scripts that execute when any user, including an administrator, opens the affected transaction.",
+      "severity": "medium",
+      "cvssScore": 6.8,
+      "isSalesforce": false,
+      "product": "The ERP",
+      "publishedAt": "2026-12-20T20:10:52.520",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105201"
+    },
+    {
+      "id": "nvd_cve_CVE-2026-105200",
+      "source": "nvd_cve",
+      "sourceLabel": "NVD / CVE",
+      "title": "CVE-2026-105200 · Faille logicielle",
+      "cveId": "CVE-2026-105200",
+      "simpleSummary": "Une faille de sécurité a été découverte sur The ERP. Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si The ERP est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Planifiez la mise à jour lors de votre prochaine maintenance."
+      ],
+      "technicalDetails": "The ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce WordPress plugin before 2.0.0 does not sanitise or escape a department field submitted through one of its HR REST API routes before storing it and later outputting it on an administrative screen, allowing users with a ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce WordPress plugin before 2.0.0-specific HR management role to inject arbitrary web scripts that execute when any higher-privileged user, including an administrator, views that screen.",
+      "severity": "medium",
+      "cvssScore": 6.8,
+      "isSalesforce": false,
+      "product": "The ERP",
+      "publishedAt": "2026-12-20T20:10:52.417",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105200"
+    },
+    {
+      "id": "nvd_cve_CVE-2026-105136",
+      "source": "nvd_cve",
+      "sourceLabel": "NVD / CVE",
+      "title": "CVE-2026-105136 · Blocage ou panne du service",
+      "cveId": "CVE-2026-105136",
+      "simpleSummary": "Un attaquant peut provoquer un blocage ou un ralentissement sévère de FreeRDP before 3.34.0 contains an in, empêchant les utilisateurs normaux de travailler.",
+      "whatToDo": [
+        "Planifiez la mise à jour corrective.",
+        "Vérifiez les limites de trafic et la surveillance (monitoring) du service."
+      ],
+      "technicalDetails": "FreeRDP before 3.34.0 contains an integer overflow in the cliprdr FILECONTENTS_RESPONSE length computation that leads to a heap buffer overflow. A malicious RDP server can send a FILECONTENTS_REQUEST with a large cbRequested value, wrapping the allocation size and writing roughly 4 GiB past the buffer to crash the client.",
+      "severity": "medium",
+      "cvssScore": 4.8,
+      "isSalesforce": false,
+      "product": "FreeRDP before 3.34.0 contains an in",
+      "publishedAt": "2026-12-20T20:10:44.470",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105136"
+    },
+    {
+      "id": "nvd_cve_CVE-2026-105082",
+      "source": "nvd_cve",
+      "sourceLabel": "NVD / CVE",
+      "title": "CVE-2026-105082 · Blocage ou panne du service",
+      "cveId": "CVE-2026-105082",
+      "simpleSummary": "Un attaquant peut provoquer un blocage ou un ralentissement sévère de FreeRDP from 2.0.0 before 3.34.0 con, empêchant les utilisateurs normaux de travailler.",
+      "whatToDo": [
+        "Planifiez la mise à jour corrective.",
+        "Vérifiez les limites de trafic et la surveillance (monitoring) du service."
+      ],
+      "technicalDetails": "FreeRDP from 2.0.0 before 3.34.0 contains a 32-bit integer overflow in remdesk_send_ctl_authenticate_pdu() that wraps the PDU allocation size. A malicious Remote Assistance server with a crafted .msrcIncident file can shrink the heap buffer and write attacker-controlled ticket data, corrupting the heap and crashing the client.",
+      "severity": "low",
+      "cvssScore": 2,
+      "isSalesforce": false,
+      "product": "FreeRDP from 2.0.0 before 3.34.0 con",
+      "publishedAt": "2026-12-20T20:10:39.587",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105082"
+    },
+    {
+      "id": "nvd_cve_CVE-2026-103759",
+      "source": "nvd_cve",
+      "sourceLabel": "NVD / CVE",
+      "title": "CVE-2026-103759 · Faille logicielle",
+      "cveId": "CVE-2026-103759",
+      "simpleSummary": "Une faille de sécurité a été découverte sur FreeRDP from 3.32.0 before 3.34.0 co. Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si FreeRDP from 3.32.0 before 3.34.0 co est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "FreeRDP from 3.32.0 before 3.34.0 contains an unbounded channel reassembly vulnerability in ChannelPduTracker for SHOW_PROTOCOL channels like cliprdr, rdpdr, and rail. Authenticated clients can send fragmented messages with FIRST but no LAST flag, causing the server to retain every byte until session end and exhaust memory.",
+      "severity": "high",
+      "cvssScore": 7.1,
+      "isSalesforce": false,
+      "product": "FreeRDP from 3.32.0 before 3.34.0 co",
+      "publishedAt": "2026-12-20T20:09:13.973",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103759"
+    },
+    {
+      "id": "nvd_cve_CVE-2026-103477",
+      "source": "nvd_cve",
+      "sourceLabel": "NVD / CVE",
+      "title": "CVE-2026-103477 · Faille logicielle",
+      "cveId": "CVE-2026-103477",
+      "simpleSummary": "Une faille de sécurité a été découverte sur Rejected reason. Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si Rejected reason est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Planifiez la mise à jour lors de votre prochaine maintenance."
+      ],
+      "technicalDetails": "Rejected reason: This CVE ID has been rejected or withdrawn by its CVE Numbering Authority.",
+      "severity": "medium",
+      "isSalesforce": false,
+      "product": "Rejected reason",
+      "publishedAt": "2026-12-20T20:08:56.743",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103477"
+    },
+    {
+      "id": "nvd_cve_CVE-2026-102575",
+      "source": "nvd_cve",
+      "sourceLabel": "NVD / CVE",
+      "title": "CVE-2026-102575 · Faille logicielle",
+      "cveId": "CVE-2026-102575",
+      "simpleSummary": "Une faille de sécurité a été découverte sur IBM Sterling B2B Integrator 6.2.1.0. Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si IBM Sterling B2B Integrator 6.2.1.0 est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "IBM Sterling B2B Integrator 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2, and IBM Sterling File Gateway 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2 could allow a remote authenticated attacker to execute arbitrary SQL commands due to improper neutralization of special elements used in an SQL command.",
+      "severity": "high",
+      "cvssScore": 8.7,
+      "isSalesforce": false,
+      "product": "IBM Sterling B2B Integrator 6.2.1.0",
+      "publishedAt": "2026-12-20T20:07:59.603",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102575"
+    },
+    {
+      "id": "nvd_cve_CVE-2026-100742",
+      "source": "nvd_cve",
+      "sourceLabel": "NVD / CVE",
+      "title": "CVE-2026-100742 · Contournement de connexion",
+      "cveId": "CVE-2026-100742",
+      "simpleSummary": "Un attaquant peut entrer dans The miniOrange OTP Login sans connaître le mot de passe ni avoir le droit d'accès.",
+      "whatToDo": [
+        "Appliquez le correctif immédiatement.",
+        "Activez la double authentification (MFA) partout où c’est possible.",
+        "Vérifiez l’historique des connexions récentes pour repérer un accès inconnu."
+      ],
+      "technicalDetails": "The miniOrange OTP Login, Verification and SMS Notifications WordPress plugin before 5.5.8 does not require any password or one-time-code verification on one of its passwordless login flows, allowing unauthenticated attackers to log in as any user, including administrators, by supplying only a valid username. Exploitation requires the miniOrange OTP Login, Verification and SMS Notifications WordPress plugin before 5.5.8 to be configured for OTP-only login with its delayed-OTP option enabled, and the targeted user to have completed a legitimate OTP login within the configured delay window.",
+      "severity": "high",
+      "cvssScore": 8.1,
+      "isSalesforce": false,
+      "product": "The miniOrange OTP Login",
+      "publishedAt": "2026-12-20T20:05:13.073",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100742"
+    },
+    {
+      "id": "nvd_cve_CVE-2025-15704",
+      "source": "nvd_cve",
+      "sourceLabel": "NVD / CVE",
+      "title": "CVE-2025-15704 · Piège dans le navigateur (XSS)",
+      "cveId": "CVE-2025-15704",
+      "simpleSummary": "Un pirate peut injecter un faux script dans une page de The Countdown Timer pour voler la session d'un utilisateur connecté.",
+      "whatToDo": [
+        "Installez la mise à jour du logiciel ou du composant web.",
+        "Ne cliquez pas sur des liens suspects menant vers cette application."
+      ],
+      "technicalDetails": "The Countdown Timer & CountUp, Sales Countdown for WooCommerce WordPress plugin before 3.1.0 does not sanitise and escape some of its widget settings, which could allow high privilege users such as administrators to perform Stored Cross-Site Scripting attacks even when the unfiltered_html capability is disallowed, for example in a multisite setup.",
+      "severity": "low",
+      "cvssScore": 3.5,
+      "isSalesforce": false,
+      "product": "The Countdown Timer",
+      "publishedAt": "2026-12-20T18:54:16.100",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-15704"
+    },
+    {
+      "id": "kev_CVE-2026-152070",
+      "source": "cisa_kev",
+      "sourceLabel": "CISA KEV (Attaquée)",
+      "title": "CVE-2026-152070 · Acronis Backup Improper Authorization Vulnerability",
+      "cveId": "CVE-2026-152070",
+      "simpleSummary": "Attention : cette faille est déjà utilisée par des pirates en ce moment. Une personne déjà connectée avec un simple compte peut obtenir les droits administrateur complets sur Acronis Acronis Backup.",
+      "whatToDo": [
+        "Action officielle recommandée : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Mettez à jour le logiciel dès que possible.",
+        "Limitez les comptes qui ont accès à cet appareil ou à cette application.",
+        "Contrôlez si de nouveaux comptes administrateurs ont été créés récemment."
+      ],
+      "technicalDetails": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "Acronis Acronis Backup",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
+    },
+    {
+      "id": "kev_CVE-2026-152079",
+      "source": "cisa_kev",
+      "sourceLabel": "CISA KEV (Attaquée)",
+      "title": "CVE-2026-152079 · Acronis Backup OS Command Injection Vulnerability",
+      "cveId": "CVE-2026-152079",
+      "simpleSummary": "Attention : cette faille est déjà utilisée par des pirates en ce moment. Un pirate peut lancer des commandes à distance sur Acronis Acronis Backup sans autorisation, et potentiellement prendre le contrôle du système.",
+      "whatToDo": [
+        "Action officielle recommandée : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Installez la mise à jour officielle en priorité absolue.",
+        "Vérifiez si ce service est exposé directement sur Internet et limitez son accès (pare-feu / VPN).",
+        "Surveillez les connexions ou programmes inhabituels lancés sur la machine."
+      ],
+      "technicalDetails": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "Acronis Acronis Backup",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
+    },
+    {
+      "id": "kev_CVE-2026-146888",
+      "source": "cisa_kev",
+      "sourceLabel": "CISA KEV (Attaquée)",
+      "title": "CVE-2026-146888 · Mitel MiCollab OS Command Injection Vulnerability",
+      "cveId": "CVE-2026-146888",
+      "simpleSummary": "Attention : cette faille est déjà utilisée par des pirates en ce moment. Un pirate peut lancer des commandes à distance sur Mitel MiCollab sans autorisation, et potentiellement prendre le contrôle du système.",
+      "whatToDo": [
+        "Action officielle recommandée : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Installez la mise à jour officielle en priorité absolue.",
+        "Vérifiez si ce service est exposé directement sur Internet et limitez son accès (pare-feu / VPN).",
+        "Surveillez les connexions ou programmes inhabituels lancés sur la machine."
+      ],
+      "technicalDetails": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "Mitel MiCollab",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
+    },
+    {
+      "id": "kev_CVE-2026-146879",
+      "source": "cisa_kev",
+      "sourceLabel": "CISA KEV (Attaquée)",
+      "title": "CVE-2026-146879 · Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "cveId": "CVE-2026-146879",
+      "simpleSummary": "Attention : cette faille est déjà utilisée par des pirates en ce moment. Un attaquant peut entrer dans Mitel MiCollab sans connaître le mot de passe ni avoir le droit d'accès.",
+      "whatToDo": [
+        "Action officielle recommandée : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Appliquez le correctif immédiatement.",
+        "Activez la double authentification (MFA) partout où c’est possible.",
+        "Vérifiez l’historique des connexions récentes pour repérer un accès inconnu."
+      ],
+      "technicalDetails": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "Mitel MiCollab",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
+    },
+    {
+      "id": "kev_CVE-2026-146868",
+      "source": "cisa_kev",
+      "sourceLabel": "CISA KEV (Attaquée)",
+      "title": "CVE-2026-146868 · Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "cveId": "CVE-2026-146868",
+      "simpleSummary": "Attention : cette faille est déjà utilisée par des pirates en ce moment. Un pirate peut lancer des commandes à distance sur Mitel MiCollab and MiVoice sans autorisation, et potentiellement prendre le contrôle du système.",
+      "whatToDo": [
+        "Action officielle recommandée : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Installez la mise à jour officielle en priorité absolue.",
+        "Vérifiez si ce service est exposé directement sur Internet et limitez son accès (pare-feu / VPN).",
+        "Surveillez les connexions ou programmes inhabituels lancés sur la machine."
+      ],
+      "technicalDetails": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "Mitel MiCollab and MiVoice",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
+    },
+    {
+      "id": "kev_CVE-2026-146859",
+      "source": "cisa_kev",
+      "sourceLabel": "CISA KEV (Attaquée)",
+      "title": "CVE-2026-146859 · Mitel MiCollab OS Command Injection Vulnerability",
+      "cveId": "CVE-2026-146859",
+      "simpleSummary": "Attention : cette faille est déjà utilisée par des pirates en ce moment. Un pirate peut lancer des commandes à distance sur Mitel MiCollab sans autorisation, et potentiellement prendre le contrôle du système.",
+      "whatToDo": [
+        "Action officielle recommandée : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Installez la mise à jour officielle en priorité absolue.",
+        "Vérifiez si ce service est exposé directement sur Internet et limitez son accès (pare-feu / VPN).",
+        "Surveillez les connexions ou programmes inhabituels lancés sur la machine."
+      ],
+      "technicalDetails": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "Mitel MiCollab",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859"
+    },
+    {
+      "id": "kev_CVE-2026-146857",
+      "source": "cisa_kev",
+      "sourceLabel": "CISA KEV (Attaquée)",
+      "title": "CVE-2026-146857 · Mitel MiCollab SQL Injection Vulnerability",
+      "cveId": "CVE-2026-146857",
+      "simpleSummary": "Attention : cette faille est déjà utilisée par des pirates en ce moment. Une faille permet d'envoyer des requêtes piégées à Mitel MiCollab pour lire, modifier ou voler la base de données.",
+      "whatToDo": [
+        "Action officielle recommandée : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Appliquez la mise à jour de sécurité.",
+        "Si c’est une application interne ou Salesforce (Apex/SOQL), vérifiez les paramètres d’entrée et les filtres WAF."
+      ],
+      "technicalDetails": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "Mitel MiCollab",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857"
+    },
+    {
+      "id": "kev_CVE-2026-155117",
+      "source": "cisa_kev",
+      "sourceLabel": "CISA KEV (Attaquée)",
+      "title": "CVE-2026-155117 · Mitel MiCollab Untrusted Search Path Vulnerability",
+      "cveId": "CVE-2026-155117",
+      "simpleSummary": "Cette faille est déjà attaquée activement sur Internet. Une faille de sécurité a été découverte sur Mitel MiCollab. Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Action officielle recommandée : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Vérifiez si Mitel MiCollab est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "Mitel MiCollab",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117"
+    },
+    {
+      "id": "kev_CVE-2026-155111",
+      "source": "cisa_kev",
+      "sourceLabel": "CISA KEV (Attaquée)",
+      "title": "CVE-2026-155111 · Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+      "cveId": "CVE-2026-155111",
+      "simpleSummary": "Attention : cette faille est déjà utilisée par des pirates en ce moment. Un pirate peut lancer des commandes à distance sur Mitel MiCollab sans autorisation, et potentiellement prendre le contrôle du système.",
+      "whatToDo": [
+        "Action officielle recommandée : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Installez la mise à jour officielle en priorité absolue.",
+        "Vérifiez si ce service est exposé directement sur Internet et limitez son accès (pare-feu / VPN).",
+        "Surveillez les connexions ou programmes inhabituels lancés sur la machine."
+      ],
+      "technicalDetails": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services.",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "Mitel MiCollab",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
+    },
+    {
+      "id": "kev_CVE-2026-155112",
+      "source": "cisa_kev",
+      "sourceLabel": "CISA KEV (Attaquée)",
+      "title": "CVE-2026-155112 · Mitel MiCollab OS Command Injection Vulnerability",
+      "cveId": "CVE-2026-155112",
+      "simpleSummary": "Attention : cette faille est déjà utilisée par des pirates en ce moment. Un pirate peut lancer des commandes à distance sur Mitel MiCollab sans autorisation, et potentiellement prendre le contrôle du système.",
+      "whatToDo": [
+        "Action officielle recommandée : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Installez la mise à jour officielle en priorité absolue.",
+        "Vérifiez si ce service est exposé directement sur Internet et limitez son accès (pare-feu / VPN).",
+        "Surveillez les connexions ou programmes inhabituels lancés sur la machine."
+      ],
+      "technicalDetails": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "Mitel MiCollab",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112"
+    },
+    {
+      "id": "kev_CVE-2026-151754",
+      "source": "cisa_kev",
+      "sourceLabel": "CISA KEV (Attaquée)",
+      "title": "CVE-2026-151754 · Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "cveId": "CVE-2026-151754",
+      "simpleSummary": "Attention : cette faille est déjà utilisée par des pirates en ce moment. Un pirate peut lancer des commandes à distance sur Barracuda Networks Email Security Gateway (ESG) sans autorisation, et potentiellement prendre le contrôle du système.",
+      "whatToDo": [
+        "Action officielle recommandée : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Installez la mise à jour officielle en priorité absolue.",
+        "Vérifiez si ce service est exposé directement sur Internet et limitez son accès (pare-feu / VPN).",
+        "Surveillez les connexions ou programmes inhabituels lancés sur la machine."
+      ],
+      "technicalDetails": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "Barracuda Networks Email Security Gateway (ESG)",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
+    },
+    {
+      "id": "kev_CVE-2026-154269",
+      "source": "cisa_kev",
+      "sourceLabel": "CISA KEV (Attaquée)",
+      "title": "CVE-2026-154269 · Drupal Core Missing Authorization Vulnerability",
+      "cveId": "CVE-2026-154269",
+      "simpleSummary": "Attention : cette faille est déjà utilisée par des pirates en ce moment. Un attaquant peut entrer dans Drupal Core sans connaître le mot de passe ni avoir le droit d'accès.",
+      "whatToDo": [
+        "Action officielle recommandée : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Appliquez le correctif immédiatement.",
+        "Activez la double authentification (MFA) partout où c’est possible.",
+        "Vérifiez l’historique des connexions récentes pour repérer un accès inconnu."
+      ],
+      "technicalDetails": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "Drupal Core",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+    },
+    {
+      "id": "kev_CVE-2026-133146",
+      "source": "cisa_kev",
+      "sourceLabel": "CISA KEV (Attaquée)",
+      "title": "CVE-2026-133146 · Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "cveId": "CVE-2026-133146",
+      "simpleSummary": "Cette faille est déjà attaquée activement sur Internet. Une faille de sécurité a été découverte sur Ping Identity PingAM. Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Action officielle recommandée : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Vérifiez si Ping Identity PingAM est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "Ping Identity PingAM",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
+    },
+    {
+      "id": "kev_CVE-2022-32793",
+      "source": "cisa_kev",
+      "sourceLabel": "CISA KEV (Attaquée)",
+      "title": "CVE-2022-32793 · Apple Multiple Products Out-of-Bounds Write Vulnerability",
+      "cveId": "CVE-2022-32793",
+      "simpleSummary": "Attention : cette faille est déjà utilisée par des pirates en ce moment. Une erreur interne dans la façon dont Apple Multiple Products gère sa mémoire peut être exploitée pour faire planter le programme ou exécuter du code pirate.",
+      "whatToDo": [
+        "Action officielle recommandée : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Mettez à jour le logiciel ou le système vers la dernière version.",
+        "Redémarrez l’application ou l’appareil après la mise à jour."
+      ],
+      "technicalDetails": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "Apple Multiple Products",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
+    },
+    {
+      "id": "kev_CVE-2022-26771",
+      "source": "cisa_kev",
+      "sourceLabel": "CISA KEV (Attaquée)",
+      "title": "CVE-2022-26771 · Apple Multiple Products Out-of-Bounds Write Vulnerability",
+      "cveId": "CVE-2022-26771",
+      "simpleSummary": "Attention : cette faille est déjà utilisée par des pirates en ce moment. Un pirate peut lancer des commandes à distance sur Apple Multiple Products sans autorisation, et potentiellement prendre le contrôle du système.",
+      "whatToDo": [
+        "Action officielle recommandée : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Installez la mise à jour officielle en priorité absolue.",
+        "Vérifiez si ce service est exposé directement sur Internet et limitez son accès (pare-feu / VPN).",
+        "Surveillez les connexions ou programmes inhabituels lancés sur la machine."
+      ],
+      "technicalDetails": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "Apple Multiple Products",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
+    },
+    {
+      "id": "kev_CVE-2024-3157",
+      "source": "cisa_kev",
+      "sourceLabel": "CISA KEV (Attaquée)",
+      "title": "CVE-2024-3157 · Google Chromium Out-of-Bounds Write Vulnerability",
+      "cveId": "CVE-2024-3157",
+      "simpleSummary": "Attention : cette faille est déjà utilisée par des pirates en ce moment. Une erreur interne dans la façon dont Google Chromium gère sa mémoire peut être exploitée pour faire planter le programme ou exécuter du code pirate.",
+      "whatToDo": [
+        "Action officielle recommandée : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Mettez à jour le logiciel ou le système vers la dernière version.",
+        "Redémarrez l’application ou l’appareil après la mise à jour."
+      ],
+      "technicalDetails": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "Google Chromium",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
+    },
+    {
+      "id": "certfr_https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/",
+      "source": "cert_fr",
+      "sourceLabel": "CERT-FR Avis",
+      "title": "Vulnérabilité dans Microsoft Windows (11 décembre 2026)",
+      "simpleSummary": "Une faille de sécurité a été découverte sur Vulnérabilité dans Microsoft Windows (11 décembre 2026). Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si Vulnérabilité dans Microsoft Windows (11 décembre 2026) est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Microsoft indique que la vulnérabilité CVE-2026-105519 est activement exploitée.",
+      "severity": "high",
+      "activelyExploited": false,
+      "isSalesforce": false,
+      "product": "Vulnérabilité dans Microsoft Windows (11 décembre 2026)",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/"
+    },
+    {
+      "id": "certfr_https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723/",
+      "source": "cert_fr",
+      "sourceLabel": "CERT-FR Avis",
+      "title": "Multiples vulnérabilités dans Siemens Desigo CC (11 décembre 2026)",
+      "simpleSummary": "Une faille de sécurité a été découverte sur Multiples vulnérabilités dans Siemens Desigo CC (11 décembre 2026). Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si Multiples vulnérabilités dans Siemens Desigo CC (11 décembre 2026) est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "De multiples vulnérabilités ont été découvertes dans Siemens Desigo CC. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données.",
+      "severity": "high",
+      "activelyExploited": false,
+      "isSalesforce": false,
+      "product": "Siemens Desigo CC (11 décembre 2026)",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723/"
+    },
+    {
+      "id": "certfr_https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1724/",
+      "source": "cert_fr",
+      "sourceLabel": "CERT-FR Avis",
+      "title": "Multiples vulnérabilités dans les produits Citrix (11 décembre 2026)",
+      "simpleSummary": "Une personne déjà connectée avec un simple compte peut obtenir les droits administrateur complets sur Multiples vulnérabilités dans les produits Citrix (11 décembre 2026).",
+      "whatToDo": [
+        "Mettez à jour le logiciel dès que possible.",
+        "Limitez les comptes qui ont accès à cet appareil ou à cette application.",
+        "Contrôlez si de nouveaux comptes administrateurs ont été créés récemment."
+      ],
+      "technicalDetails": "De multiples vulnérabilités ont été découvertes dans les produits Citrix. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "severity": "high",
+      "activelyExploited": false,
+      "isSalesforce": false,
+      "product": "les produits Citrix (11 décembre 2026)",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1724/"
+    },
+    {
+      "id": "certfr_https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
+      "source": "cert_fr",
+      "sourceLabel": "CERT-FR Avis",
+      "title": "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
+      "simpleSummary": "Une personne déjà connectée avec un simple compte peut obtenir les droits administrateur complets sur Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026).",
+      "whatToDo": [
+        "Mettez à jour le logiciel dès que possible.",
+        "Limitez les comptes qui ont accès à cet appareil ou à cette application.",
+        "Contrôlez si de nouveaux comptes administrateurs ont été créés récemment."
+      ],
+      "technicalDetails": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+      "severity": "high",
+      "activelyExploited": false,
+      "isSalesforce": false,
+      "product": "le noyau Linux de Debian (11 décembre 2026)",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/"
+    },
+    {
+      "id": "certfr_https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1726/",
+      "source": "cert_fr",
+      "sourceLabel": "CERT-FR Avis",
+      "title": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (11 décembre 2026)",
+      "simpleSummary": "Une personne déjà connectée avec un simple compte peut obtenir les droits administrateur complets sur Multiples vulnérabilités dans le noyau Linux de Debian LTS (11 décembre 2026).",
+      "whatToDo": [
+        "Mettez à jour le logiciel dès que possible.",
+        "Limitez les comptes qui ont accès à cet appareil ou à cette application.",
+        "Contrôlez si de nouveaux comptes administrateurs ont été créés récemment."
+      ],
+      "technicalDetails": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+      "severity": "high",
+      "activelyExploited": false,
+      "isSalesforce": false,
+      "product": "le noyau Linux de Debian LTS (11 décembre 2026)",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1726/"
+    },
+    {
+      "id": "certfr_https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1727/",
+      "source": "cert_fr",
+      "sourceLabel": "CERT-FR Avis",
+      "title": "Multiples vulnérabilités dans Samba (11 décembre 2026)",
+      "simpleSummary": "Un attaquant peut provoquer un blocage ou un ralentissement sévère de Multiples vulnérabilités dans Samba (11 décembre 2026), empêchant les utilisateurs normaux de travailler.",
+      "whatToDo": [
+        "Planifiez la mise à jour corrective.",
+        "Vérifiez les limites de trafic et la surveillance (monitoring) du service."
+      ],
+      "technicalDetails": "De multiples vulnérabilités ont été découvertes dans Samba. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+      "severity": "high",
+      "activelyExploited": false,
+      "isSalesforce": false,
+      "product": "Samba (11 décembre 2026)",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1727/"
+    },
+    {
+      "id": "certfr_https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1728/",
+      "source": "cert_fr",
+      "sourceLabel": "CERT-FR Avis",
+      "title": "Multiples vulnérabilités dans PostgreSQL (11 décembre 2026)",
+      "simpleSummary": "Une personne déjà connectée avec un simple compte peut obtenir les droits administrateur complets sur Multiples vulnérabilités dans PostgreSQL (11 décembre 2026).",
+      "whatToDo": [
+        "Mettez à jour le logiciel dès que possible.",
+        "Limitez les comptes qui ont accès à cet appareil ou à cette application.",
+        "Contrôlez si de nouveaux comptes administrateurs ont été créés récemment."
+      ],
+      "technicalDetails": "De multiples vulnérabilités ont été découvertes dans PostgreSQL. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un contournement de la politique de sécurité et un problème de sécurité non spécifié par l'éditeur.",
+      "severity": "high",
+      "activelyExploited": false,
+      "isSalesforce": false,
+      "product": "PostgreSQL (11 décembre 2026)",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1728/"
+    },
+    {
+      "id": "certfr_https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1721/",
+      "source": "cert_fr",
+      "sourceLabel": "CERT-FR Avis",
+      "title": "Multiples vulnérabilités dans Papercut (10 décembre 2026)",
+      "simpleSummary": "Une personne déjà connectée avec un simple compte peut obtenir les droits administrateur complets sur Multiples vulnérabilités dans Papercut (10 décembre 2026).",
+      "whatToDo": [
+        "Mettez à jour le logiciel dès que possible.",
+        "Limitez les comptes qui ont accès à cet appareil ou à cette application.",
+        "Contrôlez si de nouveaux comptes administrateurs ont été créés récemment."
+      ],
+      "technicalDetails": "De multiples vulnérabilités ont été découvertes dans Papercut. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
+      "severity": "high",
+      "activelyExploited": false,
+      "isSalesforce": false,
+      "product": "Papercut (10 décembre 2026)",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1721/"
+    },
+    {
+      "id": "certfr_https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1718/",
+      "source": "cert_fr",
+      "sourceLabel": "CERT-FR Avis",
+      "title": "Multiples vulnérabilités dans les produits Fortinet (10 décembre 2026)",
+      "simpleSummary": "Une personne déjà connectée avec un simple compte peut obtenir les droits administrateur complets sur Multiples vulnérabilités dans les produits Fortinet (10 décembre 2026).",
+      "whatToDo": [
+        "Mettez à jour le logiciel dès que possible.",
+        "Limitez les comptes qui ont accès à cet appareil ou à cette application.",
+        "Contrôlez si de nouveaux comptes administrateurs ont été créés récemment."
+      ],
+      "technicalDetails": "De multiples vulnérabilités ont été découvertes dans les produits Fortinet. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance. Fortinet indique que la vulnérabilité...",
+      "severity": "high",
+      "activelyExploited": false,
+      "isSalesforce": false,
+      "product": "les produits Fortinet (10 décembre 2026)",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1718/"
+    },
+    {
+      "id": "certfr_https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/",
+      "source": "cert_fr",
+      "sourceLabel": "CERT-FR Avis",
+      "title": "Multiples vulnérabilités dans les produits Ivanti (09 décembre 2026)",
+      "simpleSummary": "Une faille permet d'envoyer des requêtes piégées à Multiples vulnérabilités dans les produits Ivanti (09 décembre 2026) pour lire, modifier ou voler la base de données.",
+      "whatToDo": [
+        "Appliquez la mise à jour de sécurité.",
+        "Si c’est une application interne ou Salesforce (Apex/SOQL), vérifiez les paramètres d’entrée et les filtres WAF."
+      ],
+      "technicalDetails": "De multiples vulnérabilités ont été découvertes dans les produits Ivanti. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection SQL (SQLi).",
+      "severity": "high",
+      "activelyExploited": false,
+      "isSalesforce": false,
+      "product": "les produits Ivanti (09 décembre 2026)",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/"
+    },
+    {
+      "id": "sf_trust_20004629",
+      "source": "salesforce_trust",
+      "sourceLabel": "Salesforce Trust",
+      "title": "Salesforce · Incident résolu (coreService)",
+      "simpleSummary": "Un problème technique sur coreService a été résolu par Salesforce. Instances : IND206.",
+      "whatToDo": [
+        "Vérifiez que vos utilisateurs peuvent travailler normalement."
+      ],
+      "technicalDetails": "Incident Salesforce #20004629",
+      "severity": "info",
+      "isSalesforce": true,
+      "product": "Salesforce (coreService)",
+      "publishedAt": "2026-12-07T19:33:08.854Z",
+      "url": "https://status.salesforce.com/incidents/20004629"
+    },
+    {
+      "id": "sf_trust_20004627",
+      "source": "salesforce_trust",
+      "sourceLabel": "Salesforce Trust",
+      "title": "Salesforce · Incident résolu (coreService)",
+      "simpleSummary": "Un problème technique sur coreService a été résolu par Salesforce. Instances : USA1192.",
+      "whatToDo": [
+        "Vérifiez que vos utilisateurs peuvent travailler normalement."
+      ],
+      "technicalDetails": "Incident Salesforce #20004627",
+      "severity": "info",
+      "isSalesforce": true,
+      "product": "Salesforce (coreService)",
+      "publishedAt": "2026-12-07T19:27:30.705Z",
+      "url": "https://status.salesforce.com/incidents/20004627"
+    },
+    {
+      "id": "sf_trust_20004625",
+      "source": "salesforce_trust",
+      "sourceLabel": "Salesforce Trust",
+      "title": "Salesforce · Incident résolu (coreService)",
+      "simpleSummary": "Un problème technique sur coreService a été résolu par Salesforce. Instances : FRA2S.",
+      "whatToDo": [
+        "Vérifiez que vos utilisateurs peuvent travailler normalement."
+      ],
+      "technicalDetails": "Incident Salesforce #20004625",
+      "severity": "info",
+      "isSalesforce": true,
+      "product": "Salesforce (coreService)",
+      "publishedAt": "2026-12-07T17:02:10.766Z",
+      "url": "https://status.salesforce.com/incidents/20004625"
+    },
+    {
+      "id": "sf_trust_20004623",
+      "source": "salesforce_trust",
+      "sourceLabel": "Salesforce Trust",
+      "title": "Salesforce · Incident résolu (ServiceCloudVoice, coreService, search)",
+      "simpleSummary": "Un problème technique sur ServiceCloudVoice, coreService, search a été résolu par Salesforce. Instances : CS236, CS238, CS240, CS244, CS245.",
+      "whatToDo": [
+        "Vérifiez que vos utilisateurs peuvent travailler normalement."
+      ],
+      "technicalDetails": "Incident Salesforce #20004623",
+      "severity": "info",
+      "isSalesforce": true,
+      "product": "Salesforce (ServiceCloudVoice, coreService, search)",
+      "publishedAt": "2026-12-06T16:23:34.772Z",
+      "url": "https://status.salesforce.com/incidents/20004623"
+    },
+    {
+      "id": "sf_trust_20004621",
+      "source": "salesforce_trust",
+      "sourceLabel": "Salesforce Trust",
+      "title": "Salesforce · Incident résolu (APIManager)",
+      "simpleSummary": "Un problème technique sur APIManager a été résolu par Salesforce. Instances : ANYPOINTMANAGEMENTCENTER-AU, ANYPOINTMANAGEMENTCENTER-BR, ANYPOINTMANAGEMENTCENTER-CA, ANYPOINTMANAGEMENTCENTER-EU, ANYPOINTMANAGEMENTCENTER-IN.",
+      "whatToDo": [
+        "Vérifiez que vos utilisateurs peuvent travailler normalement."
+      ],
+      "technicalDetails": "Incident Salesforce #20004621",
+      "severity": "info",
+      "isSalesforce": true,
+      "product": "Salesforce (APIManager)",
+      "publishedAt": "2026-12-04T17:00:17.775Z",
+      "url": "https://status.salesforce.com/incidents/20004621"
+    },
+    {
+      "id": "sf_trust_20004619",
+      "source": "salesforce_trust",
+      "sourceLabel": "Salesforce Trust",
+      "title": "Salesforce · Incident résolu (Customer360Audiences)",
+      "simpleSummary": "Un problème technique sur Customer360Audiences a été résolu par Salesforce. Instances : USA9002, USA9004S, USA9006S, USA9008, USA9010S.",
+      "whatToDo": [
+        "Vérifiez que vos utilisateurs peuvent travailler normalement."
+      ],
+      "technicalDetails": "Incident Salesforce #20004619",
+      "severity": "info",
+      "isSalesforce": true,
+      "product": "Salesforce (Customer360Audiences)",
+      "publishedAt": "2026-12-04T15:15:33.442Z",
+      "url": "https://status.salesforce.com/incidents/20004619"
+    },
+    {
+      "id": "sf_trust_20004617",
+      "source": "salesforce_trust",
+      "sourceLabel": "Salesforce Trust",
+      "title": "Salesforce · Incident résolu (coreService)",
+      "simpleSummary": "Un problème technique sur coreService a été résolu par Salesforce. Instances : NA225.",
+      "whatToDo": [
+        "Vérifiez que vos utilisateurs peuvent travailler normalement."
+      ],
+      "technicalDetails": "Incident Salesforce #20004617",
+      "severity": "info",
+      "isSalesforce": true,
+      "product": "Salesforce (coreService)",
+      "publishedAt": "2026-12-02T17:27:58.679Z",
+      "url": "https://status.salesforce.com/incidents/20004617"
+    },
+    {
+      "id": "sf_trust_20004616",
+      "source": "salesforce_trust",
+      "sourceLabel": "Salesforce Trust",
+      "title": "Salesforce · Incident résolu (Agentforce)",
+      "simpleSummary": "Un problème technique sur Agentforce a été résolu par Salesforce. Instances : USA9402, USA9404S, USA9406S, USA9902, USA9904S.",
+      "whatToDo": [
+        "Vérifiez que vos utilisateurs peuvent travailler normalement."
+      ],
+      "technicalDetails": "Incident Salesforce #20004616",
+      "severity": "info",
+      "isSalesforce": true,
+      "product": "Salesforce (Agentforce)",
+      "publishedAt": "2026-12-02T15:45:12.803Z",
+      "url": "https://status.salesforce.com/incidents/20004616"
+    },
+    {
+      "id": "sf_trust_20004614",
+      "source": "salesforce_trust",
+      "sourceLabel": "Salesforce Trust",
+      "title": "Salesforce · Incident résolu (APIFunctionalMonitoring)",
+      "simpleSummary": "Un problème technique sur APIFunctionalMonitoring a été résolu par Salesforce. Instances : ANYPOINTMANAGEMENTCENTER-EU, ANYPOINTMANAGEMENTCENTER-US.",
+      "whatToDo": [
+        "Vérifiez que vos utilisateurs peuvent travailler normalement."
+      ],
+      "technicalDetails": "Incident Salesforce #20004614",
+      "severity": "info",
+      "isSalesforce": true,
+      "product": "Salesforce (APIFunctionalMonitoring)",
+      "publishedAt": "2026-12-02T06:48:21.730Z",
+      "url": "https://status.salesforce.com/incidents/20004614"
+    },
+    {
+      "id": "sf_trust_20004612",
+      "source": "salesforce_trust",
+      "sourceLabel": "Salesforce Trust",
+      "title": "Salesforce · Incident résolu (APIDesigner, APIManager, CloudHub20Applications-AP-SOUTHEAST-1, CloudHub20Applications-AP-SOUTHEAST-2, CloudHub20Applications-US-EAST-1, CloudHub20Applications-US-EAST-2, Exchange, RuntimeManager)",
+      "simpleSummary": "Un problème technique sur APIDesigner, APIManager, CloudHub20Applications-AP-SOUTHEAST-1, CloudHub20Applications-AP-SOUTHEAST-2, CloudHub20Applications-US-EAST-1, CloudHub20Applications-US-EAST-2, Exchange, RuntimeManager a été résolu par Salesforce. Instances : ANYPOINTMANAGEMENTCENTER-US, DESIGNCENTER-US, RUNTIMEPLANE-US.",
+      "whatToDo": [
+        "Vérifiez que vos utilisateurs peuvent travailler normalement."
+      ],
+      "technicalDetails": "Incident Salesforce #20004612",
+      "severity": "info",
+      "isSalesforce": true,
+      "product": "Salesforce (APIDesigner, APIManager, CloudHub20Applications-AP-SOUTHEAST-1, CloudHub20Applications-AP-SOUTHEAST-2, CloudHub20Applications-US-EAST-1, CloudHub20Applications-US-EAST-2, Exchange, RuntimeManager)",
+      "publishedAt": "2026-12-01T02:00:00.976Z",
+      "url": "https://status.salesforce.com/incidents/20004612"
+    },
+    {
+      "id": "certfr_https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
+      "source": "cert_fr",
+      "sourceLabel": "CERT-FR Avis",
+      "title": "Multiples vulnérabilités dans les produits VMware (25 novembre 2026)",
+      "simpleSummary": "Une personne déjà connectée avec un simple compte peut obtenir les droits administrateur complets sur Multiples vulnérabilités dans les produits VMware (25 novembre 2026).",
+      "whatToDo": [
+        "Mettez à jour le logiciel dès que possible.",
+        "Limitez les comptes qui ont accès à cet appareil ou à cette application.",
+        "Contrôlez si de nouveaux comptes administrateurs ont été créés récemment."
+      ],
+      "technicalDetails": "De multiples vulnérabilités ont été découvertes dans les produits VMware. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "severity": "high",
+      "activelyExploited": false,
+      "isSalesforce": false,
+      "product": "les produits VMware (25 novembre 2026)",
+      "publishedAt": "2026-11-25T00:00:00.000Z",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/"
+    },
+    {
+      "id": "certfr_https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1569/",
+      "source": "cert_fr",
+      "sourceLabel": "CERT-FR Avis",
+      "title": "Multiples vulnérabilités dans les produits Mitel (19 novembre 2026)",
+      "simpleSummary": "Un attaquant peut provoquer un blocage ou un ralentissement sévère de Multiples vulnérabilités dans les produits Mitel (19 novembre 2026), empêchant les utilisateurs normaux de travailler.",
+      "whatToDo": [
+        "Planifiez la mise à jour corrective.",
+        "Vérifiez les limites de trafic et la surveillance (monitoring) du service."
+      ],
+      "technicalDetails": "De multiples vulnérabilités ont été découvertes dans les produits Mitel. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+      "severity": "high",
+      "activelyExploited": false,
+      "isSalesforce": false,
+      "product": "les produits Mitel (19 novembre 2026)",
+      "publishedAt": "2026-11-19T00:00:00.000Z",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1569/"
+    },
+    {
+      "id": "certfr_https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-011/",
+      "source": "cert_fr",
+      "sourceLabel": "CERT-FR Alerte",
+      "title": "Incidents de sécurité dans les pare-feux SonicWall (05 août 2025)",
+      "simpleSummary": "Cette faille est déjà attaquée activement sur Internet. Une faille de sécurité a été découverte sur Incidents de sécurité dans les pare-feux SonicWall (05 août 2025). Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si Incidents de sécurité dans les pare-feux SonicWall (05 août 2025) est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "[Mise à jour du 7 août 2025] Le 6 août 2025, SonicWall a remplacé une partie de son communiqué initial pour indiquer que les incidents de sécurité évoqués étaient vraisemblablement corrélés à la vulnérabilité CVE-2024-40766. Celle-ci a fait l'objet d'un bulletin de sécurité, SNWLID-2024-0015 (cf....",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "Incidents de sécurité dans les pare-feux SonicWall (05 août 2025)",
+      "publishedAt": "2025-08-05T00:00:00.000Z",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-011/"
+    },
+    {
+      "id": "certfr_https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-010/",
+      "source": "cert_fr",
+      "sourceLabel": "CERT-FR Alerte",
+      "title": "[MàJ] Multiples vulnérabilités dans Microsoft SharePoint (21 juillet 2025)",
+      "simpleSummary": "Cette faille est déjà attaquée activement sur Internet. Une faille de sécurité a été découverte sur [MàJ] Multiples vulnérabilités dans Microsoft SharePoint (21 juillet 2025). Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si [MàJ] Multiples vulnérabilités dans Microsoft SharePoint (21 juillet 2025) est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "**[Mise à jour du 23 juillet 2025]** Le 20 juillet 2025, Microsoft a publié des correctifs pour une vulnérabilité de type limitation insuffisante d'un chemin d'accès à un répertoire restreint, aussi appelé *path traversal*, affectant SharePoint Enterprise Server 2016, SharePoint Server 2019 et...",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "[MàJ] Multiples vulnérabilités dans Microsoft SharePoint (21 juillet 2025)",
+      "publishedAt": "2025-07-21T00:00:00.000Z",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-010/"
+    },
+    {
+      "id": "certfr_https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-009/",
+      "source": "cert_fr",
+      "sourceLabel": "CERT-FR Alerte",
+      "title": "Multiples vulnérabilités dans Citrix NetScaler ADC et NetScaler Gateway (01 juillet 2025)",
+      "simpleSummary": "Cette faille est déjà attaquée activement sur Internet. Une faille de sécurité a été découverte sur Multiples vulnérabilités dans Citrix NetScaler ADC et NetScaler Gateway (01 juillet 2025). Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si Multiples vulnérabilités dans Citrix NetScaler ADC et NetScaler Gateway (01 juillet 2025) est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "**[Mise à jour du 17 juillet 2025]** L'éditeur a publié un lien contenant une méthode d'évaluation permettant d'identifier des tentatives d'exploitation dans les journaux applicatifs et systèmes [12]. **[Mise à jour du 7 juillet 2025]** Le 17 juin 2025, Citrix a publié un bulletin de sécurité...",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "Citrix NetScaler ADC et NetScaler Gateway (01 juillet 2025)",
+      "publishedAt": "2025-07-01T00:00:00.000Z",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-009/"
+    },
+    {
+      "id": "certfr_https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-008/",
+      "source": "cert_fr",
+      "sourceLabel": "CERT-FR Alerte",
+      "title": "[MàJ] Vulnérabilité dans Roundcube (05 juin 2025)",
+      "simpleSummary": "Cette faille est déjà attaquée activement sur Internet. Une faille de sécurité a été découverte sur [MàJ] Vulnérabilité dans Roundcube (05 juin 2025). Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si [MàJ] Vulnérabilité dans Roundcube (05 juin 2025) est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "[Mise à jour du 06 juin 2025] Une preuve de concept est publiquement disponible. [Publication initiale] Le 01 juin 2025, Roundcube a publié des correctifs concernant une vulnérabilité critique affectant son portail de messagerie ainsi que tous les produits l'incluant (par exemple cPanel et...",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "[MàJ] Vulnérabilité dans Roundcube (05 juin 2025)",
+      "publishedAt": "2025-06-05T00:00:00.000Z",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-008/"
+    },
+    {
+      "id": "salesforce_cve_CVE-2025-4659",
+      "source": "salesforce_cve",
+      "sourceLabel": "Salesforce Sécurité",
+      "title": "CVE-2025-4659 · Contournement de connexion",
+      "cveId": "CVE-2025-4659",
+      "simpleSummary": "Un attaquant peut entrer dans Salesforce sans connaître le mot de passe ni avoir le droit d'accès.",
+      "whatToDo": [
+        "Appliquez le correctif immédiatement.",
+        "Activez la double authentification (MFA) partout où c’est possible.",
+        "Vérifiez l’historique des connexions récentes pour repérer un accès inconnu."
+      ],
+      "technicalDetails": "The Integration for Salesforce and Contact Form 7, WPForms, Elementor, Formidable, Ninja Forms plugin for WordPress is vulnerable to Full Path Disclosure in all versions up to, and including, 1.4.4. This makes it possible for unauthenticated attackers to retrieve the full path of the web application, which can be used to aid other attacks. The information displayed is not useful on its own, and requires another vulnerability to be present for damage to an affected website.",
+      "severity": "medium",
+      "cvssScore": 5.3,
+      "isSalesforce": true,
+      "product": "Salesforce",
+      "publishedAt": "2025-05-30T06:15:28.797",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4659"
+    },
+    {
+      "id": "certfr_https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-007/",
+      "source": "cert_fr",
+      "sourceLabel": "CERT-FR Alerte",
+      "title": "Multiples vulnérabilités dans Ivanti Endpoint Manager Mobile (EPMM) (14 mai 2025)",
+      "simpleSummary": "Cette faille est déjà attaquée activement sur Internet. Une faille de sécurité a été découverte sur Multiples vulnérabilités dans Ivanti Endpoint Manager Mobile (EPMM) (14 mai 2025). Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si Multiples vulnérabilités dans Ivanti Endpoint Manager Mobile (EPMM) (14 mai 2025) est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "[Mise à jour du 15 mai 2025] Une preuve de concept est publiquement disponible sur Internet. [Publication initiale] Le 13 mai 2025, Ivanti a publié deux avis de sécurité concernant les vulnérabilités CVE-2025-4427 et CVE-2025-4428. L'utilisation combinée de ces deux vulnérabilités permet...",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "Ivanti Endpoint Manager Mobile (EPMM) (14 mai 2025)",
+      "publishedAt": "2025-05-14T00:00:00.000Z",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-007/"
+    },
+    {
+      "id": "certfr_https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-006/",
+      "source": "cert_fr",
+      "sourceLabel": "CERT-FR Alerte",
+      "title": "Vulnérabilité dans les produits Fortinet (13 mai 2025)",
+      "simpleSummary": "Cette faille est déjà attaquée activement sur Internet. Une faille de sécurité a été découverte sur Vulnérabilité dans les produits Fortinet (13 mai 2025). Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si Vulnérabilité dans les produits Fortinet (13 mai 2025) est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "Le 13 mai 2025, Fortinet a publié un avis de sécurité concernant la vulnérabilité CVE-2025-32756. Celle-ci permet à un attaquant non authentifié d'exécuter du code arbitraire à distance. L'éditeur indique que cette vulnérabilité est activement exploitée. Les exploitations constatées jusqu'ici...",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "Vulnérabilité dans les produits Fortinet (13 mai 2025)",
+      "publishedAt": "2025-05-13T00:00:00.000Z",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-006/"
+    },
+    {
+      "id": "salesforce_cve_CVE-2025-47455",
+      "source": "salesforce_cve",
+      "sourceLabel": "Salesforce Sécurité",
+      "title": "CVE-2025-47455 · Sécurité Salesforce",
+      "cveId": "CVE-2025-47455",
+      "simpleSummary": "Une faille ou alerte touche l'environnement Salesforce. Elle peut affecter l'accès aux comptes, aux données clients ou aux intégrations.",
+      "whatToDo": [
+        "Consultez la page Salesforce Trust et le Health Check dans Configuration (Setup).",
+        "Vérifiez les autorisations des profils, Permission Sets et Connected Apps.",
+        "Assurez-vous que le MFA est actif pour tous les utilisateurs Salesforce."
+      ],
+      "technicalDetails": "URL Redirection to Untrusted Site ('Open Redirect') vulnerability in CRM Perks Integration for WooCommerce and Salesforce woo-salesforce-plugin-crm-perks allows Phishing.This issue affects Integration for WooCommerce and Salesforce: from n/a through <= 1.7.5.",
+      "severity": "medium",
+      "cvssScore": 4.7,
+      "isSalesforce": true,
+      "product": "Salesforce",
+      "publishedAt": "2025-05-07T15:15:59.577",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-47455"
+    },
+    {
+      "id": "certfr_https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-005/",
+      "source": "cert_fr",
+      "sourceLabel": "CERT-FR Alerte",
+      "title": "Vulnérabilité dans SAP NetWeaver (28 avril 2025)",
+      "simpleSummary": "Cette faille est déjà attaquée activement sur Internet. Une faille de sécurité a été découverte sur Vulnérabilité dans SAP NetWeaver (28 avril 2025). Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si Vulnérabilité dans SAP NetWeaver (28 avril 2025) est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "Le 24 avril 2025, SAP a publié un bulletin de sécurité relatif à la vulnérabilité CVE-2025-31324 qui permet l'exécution de code arbitraire à distance pour un utilisateur non authentifié. Cette vulnérabilité est provoquée par un contournement de la politique de sécurité qui permet de télécharger...",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "Vulnérabilité dans SAP NetWeaver (28 avril 2025)",
+      "publishedAt": "2025-04-28T00:00:00.000Z",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-005/"
+    },
+    {
+      "id": "certfr_https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-004/",
+      "source": "cert_fr",
+      "sourceLabel": "CERT-FR Alerte",
+      "title": "Activités de post-exploitation dans Fortinet FortiGate (11 avril 2025)",
+      "simpleSummary": "Cette faille est déjà attaquée activement sur Internet. Une faille de sécurité a été découverte sur Activités de post-exploitation dans Fortinet FortiGate (11 avril 2025). Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si Activités de post-exploitation dans Fortinet FortiGate (11 avril 2025) est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "Fortinet a publié le 10 avril 2025 un billet de blogue [1] indiquant l'utilisation d'une technique de post-exploitation qui permet une atteinte à la confidentialité des données de l'ensemble du système des équipements Fortigate affectés. Cette technique repose sur l'utilisation d'un lien...",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "Activités de post-exploitation dans Fortinet FortiGate (11 avril 2025)",
+      "publishedAt": "2025-04-11T00:00:00.000Z",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-004/"
+    },
+    {
+      "id": "certfr_https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-003/",
+      "source": "cert_fr",
+      "sourceLabel": "CERT-FR Alerte",
+      "title": "[MàJ] Vulnérabilité dans les produits Ivanti (03 avril 2025)",
+      "simpleSummary": "Cette faille est déjà attaquée activement sur Internet. Une faille de sécurité a été découverte sur [MàJ] Vulnérabilité dans les produits Ivanti (03 avril 2025). Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si [MàJ] Vulnérabilité dans les produits Ivanti (03 avril 2025) est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "**\\[Mise à jour du 11 avril 2025\\]** Le CERT-FR a connaissance d'une preuve de concept publique permettant de provoquer une exécution de code arbitraire à distance. **[Mise à jour du 04 avril 2025]** Le CERT-FR a connaissance d'une preuve de concept publique permettant de provoquer un arrêt du...",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "[MàJ] Vulnérabilité dans les produits Ivanti (03 avril 2025)",
+      "publishedAt": "2025-04-03T00:00:00.000Z",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-003/"
+    },
+    {
+      "id": "salesforce_cve_CVE-2025-23657",
+      "source": "salesforce_cve",
+      "sourceLabel": "Salesforce Sécurité",
+      "title": "CVE-2025-23657 · Piège dans le navigateur (XSS)",
+      "cveId": "CVE-2025-23657",
+      "simpleSummary": "Un pirate peut injecter un faux script dans une page de Salesforce pour voler la session d'un utilisateur connecté.",
+      "whatToDo": [
+        "Installez la mise à jour du logiciel ou du composant web.",
+        "Ne cliquez pas sur des liens suspects menant vers cette application."
+      ],
+      "technicalDetails": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in RusAlex WordPress-to-candidate for Salesforce CRM salesforce-wordpress-to-candidate allows Reflected XSS.This issue affects WordPress-to-candidate for Salesforce CRM: from n/a through <= 1.0.1.",
+      "severity": "high",
+      "cvssScore": 7.1,
+      "isSalesforce": true,
+      "product": "Salesforce",
+      "publishedAt": "2025-02-14T13:15:45.760",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-23657"
+    },
+    {
+      "id": "salesforce_cve_CVE-2025-26495",
+      "source": "salesforce_cve",
+      "sourceLabel": "Salesforce Sécurité",
+      "title": "CVE-2025-26495 · Sécurité Salesforce",
+      "cveId": "CVE-2025-26495",
+      "simpleSummary": "Une faille ou alerte touche l'environnement Salesforce. Elle peut affecter l'accès aux comptes, aux données clients ou aux intégrations.",
+      "whatToDo": [
+        "Consultez la page Salesforce Trust et le Health Check dans Configuration (Setup).",
+        "Vérifiez les autorisations des profils, Permission Sets et Connected Apps.",
+        "Assurez-vous que le MFA est actif pour tous les utilisateurs Salesforce."
+      ],
+      "technicalDetails": "Cleartext Storage of Sensitive Information vulnerability in Salesforce Tableau Server can record the Personal Access Token (PAT) into logging repositories.This issue affects Tableau Server: before 2022.1.3, before 2021.4.8, before 2021.3.13, before 2021.2.14, before 2021.1.16, before 2020.4.19.",
+      "severity": "high",
+      "cvssScore": 7.5,
+      "isSalesforce": true,
+      "product": "Salesforce",
+      "publishedAt": "2025-02-11T18:15:47.237",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-26495"
+    },
+    {
+      "id": "salesforce_cve_CVE-2025-26494",
+      "source": "salesforce_cve",
+      "sourceLabel": "Salesforce Sécurité",
+      "title": "CVE-2025-26494 · Contournement de connexion",
+      "cveId": "CVE-2025-26494",
+      "simpleSummary": "Un attaquant peut entrer dans Salesforce sans connaître le mot de passe ni avoir le droit d'accès.",
+      "whatToDo": [
+        "Appliquez le correctif immédiatement.",
+        "Activez la double authentification (MFA) partout où c’est possible.",
+        "Vérifiez l’historique des connexions récentes pour repérer un accès inconnu."
+      ],
+      "technicalDetails": "Server-Side Request Forgery (SSRF) vulnerability in Salesforce Tableau Server allows Authentication Bypass.This issue affects Tableau Server: from 2023.3 through 2023.3.5.",
+      "severity": "high",
+      "cvssScore": 7.7,
+      "isSalesforce": true,
+      "product": "Salesforce",
+      "publishedAt": "2025-02-11T18:15:47.060",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-26494"
+    },
+    {
+      "id": "certfr_https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-002/",
+      "source": "cert_fr",
+      "sourceLabel": "CERT-FR Alerte",
+      "title": "[MàJ] Vulnérabilité dans les produits Fortinet (14 janvier 2025)",
+      "simpleSummary": "Cette faille est déjà attaquée activement sur Internet. Une faille de sécurité a été découverte sur [MàJ] Vulnérabilité dans les produits Fortinet (14 janvier 2025). Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si [MàJ] Vulnérabilité dans les produits Fortinet (14 janvier 2025) est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "\\[Mise à jour du 28 janvier 2025\\] Une preuve de concept permettant l'exploitation de cette vulnérabilité est disponible publiquement. Le 14 janvier 2025, Fortinet a publié un avis de sécurité concernant la vulnérabilité critique CVE-2024-55591 affectant FortiOS et FortiProxy. Elle permet à un...",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "[MàJ] Vulnérabilité dans les produits Fortinet (14 janvier 2025)",
+      "publishedAt": "2025-01-14T00:00:00.000Z",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-002/"
+    },
+    {
+      "id": "certfr_https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-001/",
+      "source": "cert_fr",
+      "sourceLabel": "CERT-FR Alerte",
+      "title": "[MàJ] Vulnérabilité dans les produits Ivanti (09 janvier 2025)",
+      "simpleSummary": "Attention : cette faille est déjà utilisée par des pirates en ce moment. Une erreur interne dans la façon dont [MàJ] Vulnérabilité dans les produits Ivanti (09 janvier 2025) gère sa mémoire peut être exploitée pour faire planter le programme ou exécuter du code pirate.",
+      "whatToDo": [
+        "Mettez à jour le logiciel ou le système vers la dernière version.",
+        "Redémarrez l’application ou l’appareil après la mise à jour."
+      ],
+      "technicalDetails": "Une vulnérabilité jour-zéro de type débordement de pile a été découverte dans Ivanti Connect Secure (ICS), Policy Secure (IPS), Neurons for Zero Trust Access (ZTA) gateways. Cette vulnérabilité, d'identifiant CVE-2025-0282, permet à un attaquant non authentifié de provoquer une exécution de code...",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "[MàJ] Vulnérabilité dans les produits Ivanti (09 janvier 2025)",
+      "publishedAt": "2025-01-09T00:00:00.000Z",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-001/"
+    },
+    {
+      "id": "salesforce_cve_CVE-2024-39344",
+      "source": "salesforce_cve",
+      "sourceLabel": "Salesforce Sécurité",
+      "title": "CVE-2024-39344 · Sécurité Salesforce",
+      "cveId": "CVE-2024-39344",
+      "simpleSummary": "Une faille ou alerte touche l'environnement Salesforce. Elle peut affecter l'accès aux comptes, aux données clients ou aux intégrations.",
+      "whatToDo": [
+        "Consultez la page Salesforce Trust et le Health Check dans Configuration (Setup).",
+        "Vérifiez les autorisations des profils, Permission Sets et Connected Apps.",
+        "Assurez-vous que le MFA est actif pour tous les utilisateurs Salesforce."
+      ],
+      "technicalDetails": "An issue was discovered in the Docusign API package 8.142.14 for Salesforce. The Apttus_DocuApi__DocusignAuthentication__mdt object is installed via the marketplace from this package and stores some configuration information in a manner that could be compromised. With the default settings when installed for all users, the object can be accessible and (via its fields) could disclose some keys. These disclosed components can be combined to create a valid session via the Docusign API. This will generally lead to a complete compromise of the Docusign account because the session is for an administrator service account and may have permission to re-authenticate as specific users with the same authorization flow.",
+      "severity": "high",
+      "cvssScore": 8.1,
+      "isSalesforce": true,
+      "product": "Salesforce",
+      "publishedAt": "2024-08-21T16:15:08.013",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-39344"
+    },
+    {
+      "id": "salesforce_cve_CVE-2024-38453",
+      "source": "salesforce_cve",
+      "sourceLabel": "Salesforce Sécurité",
+      "title": "CVE-2024-38453 · Sécurité Salesforce",
+      "cveId": "CVE-2024-38453",
+      "simpleSummary": "Une faille ou alerte touche l'environnement Salesforce. Elle peut affecter l'accès aux comptes, aux données clients ou aux intégrations.",
+      "whatToDo": [
+        "Consultez la page Salesforce Trust et le Health Check dans Configuration (Setup).",
+        "Vérifiez les autorisations des profils, Permission Sets et Connected Apps.",
+        "Assurez-vous que le MFA est actif pour tous les utilisateurs Salesforce."
+      ],
+      "technicalDetails": "The Avalara for Salesforce CPQ app before 7.0 for Salesforce allows attackers to read an API key. NOTE: the current version is 11 as of mid-2024.",
+      "severity": "high",
+      "cvssScore": 7.5,
+      "isSalesforce": true,
+      "product": "Salesforce",
+      "publishedAt": "2024-07-03T06:15:04.240",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38453"
+    },
+    {
+      "id": "salesforce_cve_CVE-2024-32148",
+      "source": "salesforce_cve",
+      "sourceLabel": "Salesforce Sécurité",
+      "title": "CVE-2024-32148 · Contournement de connexion",
+      "cveId": "CVE-2024-32148",
+      "simpleSummary": "Un attaquant peut entrer dans Salesforce sans connaître le mot de passe ni avoir le droit d'accès.",
+      "whatToDo": [
+        "Appliquez le correctif immédiatement.",
+        "Activez la double authentification (MFA) partout où c’est possible.",
+        "Vérifiez l’historique des connexions récentes pour repérer un accès inconnu."
+      ],
+      "technicalDetails": "Missing Authorization vulnerability in Salesforce Pardot.This issue affects Pardot: from n/a through 2.1.0.",
+      "severity": "medium",
+      "cvssScore": 4.3,
+      "isSalesforce": true,
+      "product": "Salesforce",
+      "publishedAt": "2024-06-11T15:16:05.933",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-32148"
+    },
+    {
+      "id": "salesforce_cve_CVE-2024-34755",
+      "source": "salesforce_cve",
+      "sourceLabel": "Salesforce Sécurité",
+      "title": "CVE-2024-34755 · Sécurité Salesforce",
+      "cveId": "CVE-2024-34755",
+      "simpleSummary": "Une faille ou alerte touche l'environnement Salesforce. Elle peut affecter l'accès aux comptes, aux données clients ou aux intégrations.",
+      "whatToDo": [
+        "Consultez la page Salesforce Trust et le Health Check dans Configuration (Setup).",
+        "Vérifiez les autorisations des profils, Permission Sets et Connected Apps.",
+        "Assurez-vous que le MFA est actif pour tous les utilisateurs Salesforce."
+      ],
+      "technicalDetails": "Cross-Site Request Forgery (CSRF) vulnerability in CRM Perks Integration for Contact Form 7 and Salesforce.This issue affects Integration for Contact Form 7 and Salesforce: from n/a through 1.3.9.",
+      "severity": "medium",
+      "cvssScore": 4.3,
+      "isSalesforce": true,
+      "product": "Salesforce",
+      "publishedAt": "2024-05-17T10:15:12.980",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-34755"
+    },
+    {
+      "id": "salesforce_cve_CVE-2023-37982",
+      "source": "salesforce_cve",
+      "sourceLabel": "Salesforce Sécurité",
+      "title": "CVE-2023-37982 · Sécurité Salesforce",
+      "cveId": "CVE-2023-37982",
+      "simpleSummary": "Une faille ou alerte touche l'environnement Salesforce. Elle peut affecter l'accès aux comptes, aux données clients ou aux intégrations.",
+      "whatToDo": [
+        "Consultez la page Salesforce Trust et le Health Check dans Configuration (Setup).",
+        "Vérifiez les autorisations des profils, Permission Sets et Connected Apps.",
+        "Assurez-vous que le MFA est actif pour tous les utilisateurs Salesforce."
+      ],
+      "technicalDetails": "URL Redirection to Untrusted Site ('Open Redirect') vulnerability in CRM Perks Integration for Salesforce and Contact Form 7, WPForms, Elementor, Ninja Forms.This issue affects Integration for Salesforce and Contact Form 7, WPForms, Elementor, Ninja Forms: from n/a through 1.3.3.",
+      "severity": "medium",
+      "cvssScore": 4.7,
+      "isSalesforce": true,
+      "product": "Salesforce",
+      "publishedAt": "2023-12-19T21:15:07.897",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-37982"
+    },
+    {
+      "id": "salesforce_cve_CVE-2016-15012",
+      "source": "salesforce_cve",
+      "sourceLabel": "Salesforce Sécurité",
+      "title": "CVE-2016-15012 · Accès non autorisé aux données",
+      "cveId": "CVE-2016-15012",
+      "simpleSummary": "Une faille permet d'envoyer des requêtes piégées à Salesforce pour lire, modifier ou voler la base de données.",
+      "whatToDo": [
+        "Appliquez la mise à jour de sécurité.",
+        "Si c’est une application interne ou Salesforce (Apex/SOQL), vérifiez les paramètres d’entrée et les filtres WAF."
+      ],
+      "technicalDetails": "** UNSUPPORTED WHEN ASSIGNED ** A vulnerability was found in forcedotcom SalesforceMobileSDK-Windows up to 4.x. It has been rated as critical. This issue affects the function ComputeCountSql of the file SalesforceSDK/SmartStore/Store/QuerySpec.cs. The manipulation leads to sql injection. Upgrading to version 5.0.0 is able to address this issue. The patch is named 83b3e91e0c1e84873a6d3ca3c5887eb5b4f5a3d8. It is recommended to upgrade the affected component. The associated identifier of this vulnerability is VDB-217619. NOTE: This vulnerability only affects products that are no longer supported by the maintainer.",
+      "severity": "medium",
+      "cvssScore": 5.5,
+      "isSalesforce": true,
+      "product": "Salesforce",
+      "publishedAt": "2023-01-07T13:15:09.530",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-15012"
+    },
+    {
+      "id": "salesforce_cve_CVE-2022-29172",
+      "source": "salesforce_cve",
+      "sourceLabel": "Salesforce Sécurité",
+      "title": "CVE-2022-29172 · Sécurité Salesforce",
+      "cveId": "CVE-2022-29172",
+      "simpleSummary": "Une faille ou alerte touche l'environnement Salesforce. Elle peut affecter l'accès aux comptes, aux données clients ou aux intégrations.",
+      "whatToDo": [
+        "Consultez la page Salesforce Trust et le Health Check dans Configuration (Setup).",
+        "Vérifiez les autorisations des profils, Permission Sets et Connected Apps.",
+        "Assurez-vous que le MFA est actif pour tous les utilisateurs Salesforce."
+      ],
+      "technicalDetails": "Auth0 is an authentication broker that supports both social and enterprise identity providers, including Active Directory, LDAP, Google Apps, and Salesforce. In versions before `11.33.0`, when the “additional signup fields” feature [is configured](https://github.com/auth0/lock#additional-sign-up-fields), a malicious actor can inject invalidated HTML code into these additional fields, which is then stored in the service `user_metdata` payload (using the `name` property). Verification emails, when applicable, are generated using this metadata. It is therefor possible for an actor to craft a malicious link by injecting HTML, which is then rendered as the recipient's name within the delivered email template. You are impacted by this vulnerability if you are using `auth0-lock` version `11.32.2` or lower and are using the “additional signup fields” feature in your application. Upgrade to version `11.33.0`.",
+      "severity": "medium",
+      "cvssScore": 6.1,
+      "isSalesforce": true,
+      "product": "Salesforce",
+      "publishedAt": "2022-05-05T23:15:09.150",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-29172"
+    },
+    {
+      "id": "salesforce_cve_CVE-2020-9342",
+      "source": "salesforce_cve",
+      "sourceLabel": "Salesforce Sécurité",
+      "title": "CVE-2020-9342 · Sécurité Salesforce",
+      "cveId": "CVE-2020-9342",
+      "simpleSummary": "Une faille ou alerte touche l'environnement Salesforce. Elle peut affecter l'accès aux comptes, aux données clients ou aux intégrations.",
+      "whatToDo": [
+        "Consultez la page Salesforce Trust et le Health Check dans Configuration (Setup).",
+        "Vérifiez les autorisations des profils, Permission Sets et Connected Apps.",
+        "Assurez-vous que le MFA est actif pour tous les utilisateurs Salesforce."
+      ],
+      "technicalDetails": "The F-Secure AV parsing engine before 2020-02-05 allows virus-detection bypass via crafted Compression Method data in a GZIP archive. This affects versions before 17.0.605.474 (on Linux) of Cloud Protection For Salesforce, Email and Server Security, and Internet GateKeeper.",
+      "severity": "medium",
+      "cvssScore": 5.5,
+      "isSalesforce": true,
+      "product": "Salesforce",
+      "publishedAt": "2020-02-22T23:15:11.097",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-9342"
+    },
+    {
+      "id": "salesforce_cve_CVE-2019-5486",
+      "source": "salesforce_cve",
+      "sourceLabel": "Salesforce Sécurité",
+      "title": "CVE-2019-5486 · Contournement de connexion",
+      "cveId": "CVE-2019-5486",
+      "simpleSummary": "Un attaquant peut entrer dans Salesforce sans connaître le mot de passe ni avoir le droit d'accès.",
+      "whatToDo": [
+        "Appliquez le correctif immédiatement.",
+        "Activez la double authentification (MFA) partout où c’est possible.",
+        "Vérifiez l’historique des connexions récentes pour repérer un accès inconnu."
+      ],
+      "technicalDetails": "A authentication bypass vulnerability exists in GitLab CE/EE <v12.3.2, <v12.2.6, and <v12.1.10 in the Salesforce login integration that could be used by an attacker to create an account that bypassed domain restrictions and email verification requirements.",
+      "severity": "high",
+      "cvssScore": 8.8,
+      "isSalesforce": true,
+      "product": "Salesforce",
+      "publishedAt": "2019-12-18T21:15:14.413",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-5486"
+    },
+    {
+      "id": "salesforce_cve_CVE-2018-3777",
+      "source": "salesforce_cve",
+      "sourceLabel": "Salesforce Sécurité",
+      "title": "CVE-2018-3777 · Sécurité Salesforce",
+      "cveId": "CVE-2018-3777",
+      "simpleSummary": "Une faille ou alerte touche l'environnement Salesforce. Elle peut affecter l'accès aux comptes, aux données clients ou aux intégrations.",
+      "whatToDo": [
+        "Consultez la page Salesforce Trust et le Health Check dans Configuration (Setup).",
+        "Vérifiez les autorisations des profils, Permission Sets et Connected Apps.",
+        "Assurez-vous que le MFA est actif pour tous les utilisateurs Salesforce."
+      ],
+      "technicalDetails": "Insufficient URI encoding in restforce before 3.0.0 allows attacker to inject arbitrary parameters into Salesforce API requests.",
+      "severity": "critical",
+      "cvssScore": 9.8,
+      "isSalesforce": true,
+      "product": "Salesforce",
+      "publishedAt": "2018-08-03T20:29:00.297",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-3777"
+    },
+    {
+      "id": "certfr_https://www.cert.cyber.gouv.fr/alerte/CERTFR-2015-ALE-009/",
+      "source": "cert_fr",
+      "sourceLabel": "CERT-FR Alerte",
+      "title": "Vulnérabilité dans Apple Mac OS X (24 juillet 2015)",
+      "simpleSummary": "Attention : cette faille est déjà utilisée par des pirates en ce moment. Une personne déjà connectée avec un simple compte peut obtenir les droits administrateur complets sur Vulnérabilité dans Apple Mac OS X (24 juillet 2015).",
+      "whatToDo": [
+        "Mettez à jour le logiciel dès que possible.",
+        "Limitez les comptes qui ont accès à cet appareil ou à cette application.",
+        "Contrôlez si de nouveaux comptes administrateurs ont été créés récemment."
+      ],
+      "technicalDetails": "Une vulnérabilité a été découverte dans Apple Mac OS X. Elle permet à un attaquant de provoquer une élévation de privilèges.",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "Vulnérabilité dans Apple Mac OS X (24 juillet 2015)",
+      "publishedAt": "2015-07-24T00:00:00.000Z",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2015-ALE-009/"
+    }
+  ]
+}

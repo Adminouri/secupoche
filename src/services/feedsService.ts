@@ -1,3 +1,4 @@
+import { Platform } from 'react-native';
 import { AppSettings, CustomRssFeed, SecurityAlert, SeverityLevel } from '../types';
 import { explainVulnerabilitySimply, severityFromCvss } from '../utils/plainFrench';
 import { parseRssOrAtomXml } from '../utils/rssParser';
@@ -399,7 +400,104 @@ export const OFFLINE_DEMO_ALERTS: SecurityAlert[] = [
   },
 ];
 
+async function fetchWebSnapshot(settings: AppSettings): Promise<{
+  alerts: SecurityAlert[];
+  succeededSources: string[];
+}> {
+  const res = await fetchWithTimeout(`./feeds-snapshot.json?t=${Date.now()}`, 8000);
+  if (!res.ok) throw new Error(`Snapshot HTTP ${res.status}`);
+  const data = await res.json();
+  const raw: SecurityAlert[] = Array.isArray(data?.alerts) ? data.alerts : [];
+  const filtered = raw.filter((a) => {
+    if (a.source === 'cisa_kev') return settings.sources.cisa_kev;
+    if (a.source === 'salesforce_trust') return settings.sources.salesforce_trust;
+    if (a.source === 'salesforce_cve') return settings.sources.salesforce_cve;
+    if (a.source === 'cert_fr') return settings.sources.cert_fr;
+    if (a.source === 'nvd_cve') return settings.sources.nvd_cve;
+    return true;
+  });
+  const succeededSources: string[] = Array.isArray(data?.succeededSources)
+    ? data.succeededSources
+    : ['CISA KEV', 'Salesforce', 'CERT-FR', 'NVD'];
+  return { alerts: filtered, succeededSources };
+}
+
 export async function syncAllFeeds(settings: AppSettings): Promise<SyncReport> {
+  const mergedMap = new Map<string, SecurityAlert>();
+  const succeededSources: string[] = [];
+  const failedSources: string[] = [];
+
+  const mergeAlerts = (list: SecurityAlert[]) => {
+    for (const alert of list) {
+      const dedupKey = alert.cveId ? `cve_${alert.cveId}` : alert.id;
+      const existing = mergedMap.get(dedupKey);
+      if (!existing) {
+        mergedMap.set(dedupKey, alert);
+      } else {
+        mergedMap.set(dedupKey, {
+          ...existing,
+          activelyExploited: existing.activelyExploited || alert.activelyExploited,
+          isSalesforce: existing.isSalesforce || alert.isSalesforce,
+          cvssScore: existing.cvssScore ?? alert.cvssScore,
+          severity:
+            existing.severity === 'critical' || alert.severity === 'critical'
+              ? 'critical'
+              : existing.severity,
+        });
+      }
+    }
+  };
+
+  if (Platform.OS === 'web') {
+    const [snapRes, sfRes] = await Promise.allSettled([
+      fetchWebSnapshot(settings),
+      settings.sources.salesforce_trust ? fetchSalesforceTrust() : Promise.resolve([]),
+    ]);
+
+    if (sfRes.status === 'fulfilled' && sfRes.value.length > 0) {
+      mergeAlerts(sfRes.value);
+      succeededSources.push('Salesforce Trust (Direct)');
+    }
+    if (snapRes.status === 'fulfilled' && snapRes.value.alerts.length > 0) {
+      mergeAlerts(snapRes.value.alerts);
+      for (const s of snapRes.value.succeededSources) {
+        if (!succeededSources.includes(s)) succeededSources.push(s);
+      }
+    }
+
+    for (const feed of settings.customFeeds) {
+      if (feed.enabled && feed.url.trim()) {
+        try {
+          const items = await fetchCustomRssFeed(feed);
+          mergeAlerts(items);
+          succeededSources.push(feed.name);
+        } catch {
+          failedSources.push(feed.name);
+        }
+      }
+    }
+
+    const sortedWeb = Array.from(mergedMap.values()).sort(
+      (a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime()
+    );
+
+    if (sortedWeb.length > 0) {
+      return {
+        alerts: sortedWeb,
+        succeededSources,
+        failedSources,
+        usedOfflineFallback: false,
+      };
+    }
+
+    return {
+      alerts: OFFLINE_DEMO_ALERTS,
+      succeededSources,
+      failedSources,
+      usedOfflineFallback: true,
+    };
+  }
+
   const tasks: Array<{ name: string; promise: Promise<SecurityAlert[]> }> = [];
 
   if (settings.sources.cisa_kev) {
@@ -426,33 +524,11 @@ export async function syncAllFeeds(settings: AppSettings): Promise<SyncReport> {
 
   const settled = await Promise.allSettled(tasks.map((t) => t.promise));
 
-  const succeededSources: string[] = [];
-  const failedSources: string[] = [];
-  const mergedMap = new Map<string, SecurityAlert>();
-
   settled.forEach((result, idx) => {
     const sourceName = tasks[idx].name;
     if (result.status === 'fulfilled') {
       succeededSources.push(sourceName);
-      for (const alert of result.value) {
-        // Deduplicate by CVE ID when possible, keeping activelyExploited or Salesforce flags
-        const dedupKey = alert.cveId ? `cve_${alert.cveId}` : alert.id;
-        const existing = mergedMap.get(dedupKey);
-        if (!existing) {
-          mergedMap.set(dedupKey, alert);
-        } else {
-          mergedMap.set(dedupKey, {
-            ...existing,
-            activelyExploited: existing.activelyExploited || alert.activelyExploited,
-            isSalesforce: existing.isSalesforce || alert.isSalesforce,
-            cvssScore: existing.cvssScore ?? alert.cvssScore,
-            severity:
-              existing.severity === 'critical' || alert.severity === 'critical'
-                ? 'critical'
-                : existing.severity,
-          });
-        }
-      }
+      mergeAlerts(result.value);
     } else {
       failedSources.push(sourceName);
     }

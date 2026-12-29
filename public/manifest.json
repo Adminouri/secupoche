@@ -1,0 +1,26 @@
+{
+  "name": "SecuPoche · Sécurité & Salesforce",
+  "short_name": "SecuPoche",
+  "description": "Alertes failles de sécurité et Salesforce en français simple, plus boîte à outils SysAdmin & Cybersécurité.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090F1C",
+  "theme_color": "#090F1C",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

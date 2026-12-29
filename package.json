@@ -29,6 +29,8 @@
     "android": "expo start --android",
     "ios": "expo start --ios",
     "web": "expo start --web",
+    "fetch:feeds": "node scripts/fetch-feeds-snapshot.mjs",
+    "build:pwa": "npx expo export --platform web && node scripts/postbuild-pwa.mjs && node scripts/fetch-feeds-snapshot.mjs",
     "typecheck": "tsc --noEmit",
     "test": "vitest run"
   },

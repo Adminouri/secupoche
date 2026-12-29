@@ -22,6 +22,7 @@ type FilterChip =
   | 'all'
   | 'urgent'
   | 'salesforce'
+  | 'canada'
   | 'exploited'
   | 'certfr'
   | 'favorites';
@@ -40,6 +41,7 @@ const FILTER_CHIPS: Array<{ id: FilterChip; label: string }> = [
   { id: 'all', label: 'Tout' },
   { id: 'urgent', label: 'Urgent' },
   { id: 'salesforce', label: 'Salesforce' },
+  { id: 'canada', label: 'Canada 🇨🇦' },
   { id: 'exploited', label: 'Attaquées' },
   { id: 'certfr', label: 'CERT-FR' },
   { id: 'favorites', label: 'Favoris' },
@@ -75,6 +77,7 @@ export function AlertesScreen({
         return false;
       }
       if (filter === 'salesforce' && !a.isSalesforce) return false;
+      if (filter === 'canada' && a.source !== 'cyber_canada') return false;
       if (filter === 'exploited' && !a.activelyExploited) return false;
       if (filter === 'certfr' && a.source !== 'cert_fr') return false;
       if (filter === 'favorites' && !favSet.has(a.id)) return false;
@@ -119,6 +122,11 @@ export function AlertesScreen({
             {item.isSalesforce && (
               <View style={[styles.badge, { backgroundColor: COLORS.salesforceSoft }]}>
                 <Text style={[styles.badgeText, { color: COLORS.salesforce }]}>Salesforce</Text>
+              </View>
+            )}
+            {item.source === 'cyber_canada' && (
+              <View style={[styles.badge, { backgroundColor: COLORS.dangerSoft }]}>
+                <Text style={[styles.badgeText, { color: COLORS.danger }]}>Canada 🇨🇦</Text>
               </View>
             )}
             {item.activelyExploited && (

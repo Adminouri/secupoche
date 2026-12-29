@@ -176,6 +176,26 @@ function parseRss(xml, limit = 15) {
   }).filter((x) => x.title);
 }
 
+function parseAtom(xml, limit = 20) {
+  const matches = xml.match(/<entry(?:\s[^>]*)?>[\s\S]*?<\/entry>/gi) ?? [];
+  return matches.slice(0, limit).map((block) => {
+    const title = extractTag(block, 'title');
+    const description = extractTag(block, 'summary') || extractTag(block, 'content') || title;
+    const hrefMatch = block.match(/<link[^>]+href=["']([^"']+)["'][^>]*>/i);
+    const link = hrefMatch ? hrefMatch[1].trim() : extractTag(block, 'link') || undefined;
+    const id = extractTag(block, 'id') || link || title;
+    const pubRaw = extractTag(block, 'updated') || extractTag(block, 'published');
+    const d = new Date(pubRaw);
+    return {
+      id,
+      title,
+      description,
+      link,
+      publishedAt: Number.isNaN(d.getTime()) ? new Date().toISOString() : d.toISOString(),
+    };
+  }).filter((x) => x.title);
+}
+
 async function fetchTimeout(url, ms = 12000) {
   const ctrl = new AbortController();
   const t = setTimeout(() => ctrl.abort(), ms);
@@ -346,8 +366,56 @@ async function fetchCertFr() {
   return out;
 }
 
+async function fetchCyberCanada() {
+  const res = await fetchTimeout('https://www.cyber.gc.ca/api/cccs/atom/v1/get?feed=alerts_advisories&lang=fr', 15000);
+  if (!res.ok) throw new Error(`Cyber Canada HTTP ${res.status}`);
+  const items = parseAtom(await res.text(), 20);
+  if (items.length === 0) throw new Error('Cyber Canada empty');
+
+  return items.map((item) => {
+    const combined = `${item.title} ${item.description}`;
+    const isSalesforce = SALESFORCE_REGEX.test(combined);
+    const isAlert = /\(AL\d{2}-/i.test(item.title) || /alerte/i.test(item.title);
+    const severity = isAlert ? 'critical' : 'high';
+    const cveMatch = combined.match(/CVE-\d{4}-\d{4,7}/i);
+    const product = item.title
+      .replace(/^\[[^\]]+\]\s*/g, '')
+      .replace(/^Bulletin de sécurité\s+/i, '')
+      .replace(/^Avis de sécurité\s+/i, '')
+      .replace(/\s*\((?:AV|AL)\d{2}-\d+\).*$/i, '')
+      .trim() || 'Logiciel visé';
+
+    const exp = explainSimply({
+      title: item.title,
+      description: item.description,
+      product,
+      activelyExploited: isAlert,
+      isSalesforce,
+      severity,
+    });
+
+    return {
+      id: `cccs_${item.id}`,
+      source: 'cyber_canada',
+      sourceLabel: isAlert ? 'Centre cyber Canada (Alerte)' : 'Centre cyber Canada',
+      title: item.title,
+      cveId: cveMatch?.[0]?.toUpperCase(),
+      simpleSummary: exp.simpleSummary,
+      whatToDo: exp.whatToDo,
+      technicalDetails: item.description,
+      severity,
+      activelyExploited: isAlert,
+      isSalesforce,
+      product,
+      publishedAt: item.publishedAt,
+      url: item.link || 'https://www.cyber.gc.ca/fr/alertes-avis',
+    };
+  });
+}
+
 async function main() {
   const tasks = [
+    ['Centre cyber Canada', fetchCyberCanada()],
     ['CISA KEV', fetchCisaKev()],
     ['Salesforce Trust', fetchSalesforceTrust()],
     ['Salesforce CVE', fetchSalesforceCves()],
@@ -365,7 +433,12 @@ async function main() {
     if (res.status === 'fulfilled') {
       succeeded.push(name);
       for (const alert of res.value) {
-        const key = alert.cveId ? `cve_${alert.cveId}` : alert.id;
+        const key =
+          alert.source === 'cyber_canada' || alert.source === 'cert_fr'
+            ? alert.id
+            : alert.cveId
+              ? `cve_${alert.cveId}`
+              : alert.id;
         if (!merged.has(key)) merged.set(key, alert);
       }
     } else {

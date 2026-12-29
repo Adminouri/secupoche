@@ -264,10 +264,11 @@ export function ReglagesScreen({
           <Text style={styles.sectionTitle}>Sources intégrées</Text>
           {(
             [
+              ['cyber_canada', 'Centre cyber Canada 🇨🇦', 'Alertes et avis officiels canadiens en français (cyber.gc.ca)'],
               ['cisa_kev', 'CISA KEV', 'Failles activement attaquées dans le monde'],
               ['salesforce_trust', 'Salesforce Trust', 'Pannes et incidents Salesforce en direct'],
               ['salesforce_cve', 'Salesforce Sécurité', 'Failles touchant Salesforce, MuleSoft, Tableau'],
-              ['cert_fr', 'CERT-FR / ANSSI', 'Alertes officielles en français'],
+              ['cert_fr', 'CERT-FR / ANSSI', 'Alertes officielles en français (France)'],
               ['nvd_cve', 'NVD / NIST CVE', 'Nouvelles failles mondiales récentes'],
             ] as const
           ).map(([key, title, desc]) => (

@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-29T16:15:11.496Z",
+  "generatedAt": "2026-12-29T21:17:20.464Z",
   "succeededSources": [
+    "Centre cyber Canada",
     "CISA KEV",
     "Salesforce Trust",
     "Salesforce CVE",
@@ -9,6 +10,187 @@
   ],
   "failedSources": [],
   "alerts": [
+    {
+      "id": "cccs_https://cyber.gc.ca/fr/alertes-avis/systemes-controle-bulletin-securite-hitachi-av26-1307",
+      "source": "cyber_canada",
+      "sourceLabel": "Centre cyber Canada",
+      "title": "[Systèmes de contrôle] Bulletin de sécurité Hitachi (AV26-1307)",
+      "cveId": "CVE-2026-84726",
+      "simpleSummary": "Une faille de sécurité a été découverte sur Hitachi. Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si Hitachi est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "Numéro de série : AV26-1307 Date : 29 décembre 2026 En date du 25 décembre 2026, Hitachi est touché par une vulnérabilité dans le produit suivant : HA Monitor Option Versions antérieures à la version 4.2.6 Versions antérieures à la version 3.2.6 Le Centre pour la cybersécurité encourage les utilisateurs et les administrateurs à consulter les liens fournis et à installer les mises à jour nécessaires, dès qu'elles sont disponibles. Security information for Hitachi Server Products (CVE-2026-84726) (en anglais seulement) Hitachi Vulnerability Information (en anglais seulement)",
+      "severity": "high",
+      "activelyExploited": false,
+      "isSalesforce": false,
+      "product": "Hitachi",
+      "publishedAt": "2026-12-29T18:53:13.000Z",
+      "url": "https://cyber.gc.ca/fr/alertes-avis/systemes-controle-bulletin-securite-hitachi-av26-1307"
+    },
+    {
+      "id": "cccs_https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-dell-av26-1306",
+      "source": "cyber_canada",
+      "sourceLabel": "Centre cyber Canada",
+      "title": "Bulletin de sécurité Dell (AV26-1306)",
+      "simpleSummary": "Une faille de sécurité a été découverte sur Dell. Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si Dell est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "Numéro de série : AV26-1306 Date : 29 décembre 2026 En date du 24 décembre 2026, Dell est touché par des vulnérabilités dans le produit suivant : Dell System Update Versions antérieures à la version 2.3.0.2 or later Le Centre pour la cybersécurité encourage les utilisateurs et les administrateurs à consulter les liens fournis et à installer les mises à jour nécessaires, dès qu'elles sont disponibles. DSA-2026-553: Security update for Dell System Update (DSU) Vulnerabilities (en anglais seulement) Security Advisories, Notices and Resources (en anglais seulement)",
+      "severity": "high",
+      "activelyExploited": false,
+      "isSalesforce": false,
+      "product": "Dell",
+      "publishedAt": "2026-12-29T16:14:51.000Z",
+      "url": "https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-dell-av26-1306"
+    },
+    {
+      "id": "cccs_https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-papercut-av26-1305",
+      "source": "cyber_canada",
+      "sourceLabel": "Centre cyber Canada",
+      "title": "Bulletin de sécurité PaperCut (AV26-1305)",
+      "simpleSummary": "Une faille de sécurité a été découverte sur PaperCut. Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si PaperCut est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "Numéro de série : AV26-1305 Date : 29 décembre 2026 En date du 28 décembre 2026, PaperCut est touché par des vulnérabilités dans les produits suivants : PaperCut NG Versions antérieures à la version 26.0.8 (26.x) Versions antérieures à la version 25.0.15 (25.x) PaperCut MF Versions antérieures à la version 26.0.8 (26.x) Versions antérieures à la version 25.0.15 (25.x) Le Centre pour la cybersécurité encourage les utilisateurs et les administrateurs à consulter les liens fournis et à installer les mises à jour nécessaires, dès qu'elles sont disponibles. PaperCut NG/MF Security Bulletin (29 Dec 2026) (en anglais seulement) PaperCut Security Bulletins (en anglais seulement)",
+      "severity": "high",
+      "activelyExploited": false,
+      "isSalesforce": false,
+      "product": "PaperCut",
+      "publishedAt": "2026-12-29T16:07:38.000Z",
+      "url": "https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-papercut-av26-1305"
+    },
+    {
+      "id": "cccs_https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-ibm-av26-1304",
+      "source": "cyber_canada",
+      "sourceLabel": "Centre cyber Canada",
+      "title": "Bulletin de sécurité IBM (AV26-1304)",
+      "simpleSummary": "Une faille de sécurité a été découverte sur IBM. Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si IBM est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "Numéro de série : AV26-1304 Date : 29 décembre 2026 En date du 23 décembre 2026, IBM est touché par des vulnérabilités dans le produit suivant : IBM Cloud Pak for Data System (CPDS) Versions antérieures jusqu'à la version 2.0.2.1-IF4 Le Centre pour la cybersécurité encourage les utilisateurs et les administrateurs à consulter les liens fournis et à installer les mises à jour nécessaires. Vulnerabilities exists in IBM Cloud Pak for Data System (Yosemite 2.0) (en anglais seulement) IBM Product Security Incident Response (en anglais seulement)",
+      "severity": "high",
+      "activelyExploited": false,
+      "isSalesforce": false,
+      "product": "IBM",
+      "publishedAt": "2026-12-29T15:53:37.000Z",
+      "url": "https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-ibm-av26-1304"
+    },
+    {
+      "id": "cccs_https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-sonicwall-av26-1289",
+      "source": "cyber_canada",
+      "sourceLabel": "Centre cyber Canada",
+      "title": "Bulletin de sécurité SonicWall (AV26-1289) - Mise à jour 1",
+      "cveId": "CVE-2026-152654",
+      "simpleSummary": "Un attaquant peut entrer dans SonicWall sans connaître le mot de passe ni avoir le droit d'accès.",
+      "whatToDo": [
+        "Appliquez le correctif immédiatement.",
+        "Activez la double authentification (MFA) partout où c’est possible.",
+        "Vérifiez l’historique des connexions récentes pour repérer un accès inconnu."
+      ],
+      "technicalDetails": "Numéro de série : AV26-1289 Date : 18 décembre 2026 Mise à jour : 18 décembre 2026 En date du 17 décembre 2026, SonicWall est touché par des vulnérabilités dans le produit suivant : SMA1000 Models (6210, 7210, 8200v) Versions antérieures à la version 12.4.3-04052 (platform-hotfix) Mise à jour 1 Le Cybersecurity and Infrastructure Security Agency (CISA) a ajouté la vulnérabilité CVE-2026-152654 à son catalogue de vulnérabilités exploitées connues (KEV) le 28 décembre 2026. Le Centre pour la cybersécurité encourage les utilisateurs et les administrateurs à consulter les liens fournis et à installer les mises à jour nécessaires, dès qu'elles sont disponibles. SonicWall SMA 1000 Series Management API Authentication Bypass Vulnerability (en anglais seulement) SonicWall Security Advisory (en anglais seulement) CISA KEV: CVE-2026-152654 (en anglais seulement)",
+      "severity": "high",
+      "activelyExploited": false,
+      "isSalesforce": false,
+      "product": "SonicWall",
+      "publishedAt": "2026-12-29T15:07:31.000Z",
+      "url": "https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-sonicwall-av26-1289"
+    },
+    {
+      "id": "kev_CVE-2026-161211",
+      "source": "cisa_kev",
+      "sourceLabel": "CISA KEV (Attaquée)",
+      "title": "CVE-2026-161211 · Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+      "cveId": "CVE-2026-161211",
+      "simpleSummary": "Attention : cette faille est déjà utilisée par des pirates en ce moment. Un attaquant peut entrer dans Validator Nu.Validator sans connaître le mot de passe ni avoir le droit d'accès.",
+      "whatToDo": [
+        "Action officielle recommandée : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Appliquez le correctif immédiatement.",
+        "Activez la double authentification (MFA) partout où c’est possible.",
+        "Vérifiez l’historique des connexions récentes pour repérer un accès inconnu."
+      ],
+      "technicalDetails": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "Validator Nu.Validator",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211"
+    },
+    {
+      "id": "kev_CVE-2026-52728",
+      "source": "cisa_kev",
+      "sourceLabel": "CISA KEV (Attaquée)",
+      "title": "CVE-2026-52728 · pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+      "cveId": "CVE-2026-52728",
+      "simpleSummary": "Attention : cette faille est déjà utilisée par des pirates en ce moment. Un pirate peut lancer des commandes à distance sur pluginsGLPI GenericObject sans autorisation, et potentiellement prendre le contrôle du système.",
+      "whatToDo": [
+        "Action officielle recommandée : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Installez la mise à jour officielle en priorité absolue.",
+        "Vérifiez si ce service est exposé directement sur Internet et limitez son accès (pare-feu / VPN).",
+        "Surveillez les connexions ou programmes inhabituels lancés sur la machine."
+      ],
+      "technicalDetails": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "pluginsGLPI GenericObject",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728"
+    },
+    {
+      "id": "kev_CVE-2020-15175",
+      "source": "cisa_kev",
+      "sourceLabel": "CISA KEV (Attaquée)",
+      "title": "CVE-2020-15175 · Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+      "cveId": "CVE-2020-15175",
+      "simpleSummary": "Attention : cette faille est déjà utilisée par des pirates en ce moment. Un attaquant peut entrer dans GLPI Project / Teclib GLPI sans connaître le mot de passe ni avoir le droit d'accès.",
+      "whatToDo": [
+        "Action officielle recommandée : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Appliquez le correctif immédiatement.",
+        "Activez la double authentification (MFA) partout où c’est possible.",
+        "Vérifiez l’historique des connexions récentes pour repérer un accès inconnu."
+      ],
+      "technicalDetails": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "GLPI Project / Teclib GLPI",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175"
+    },
+    {
+      "id": "kev_CVE-2026-149358",
+      "source": "cisa_kev",
+      "sourceLabel": "CISA KEV (Attaquée)",
+      "title": "CVE-2026-149358 · CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+      "cveId": "CVE-2026-149358",
+      "simpleSummary": "Cette faille est déjà attaquée activement sur Internet. Une faille de sécurité a été découverte sur CAREL boss Supervisors. Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Action officielle recommandée : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Vérifiez si CAREL boss Supervisors est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
+      "severity": "critical",
+      "activelyExploited": true,
+      "isSalesforce": false,
+      "product": "CAREL boss Supervisors",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358"
+    },
     {
       "id": "kev_CVE-2026-152654",
       "source": "cisa_kev",
@@ -71,6 +253,139 @@
       "product": "Rocket Software Rocket Terminal Emulator",
       "publishedAt": "2026-12-28T00:00:00.000Z",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261"
+    },
+    {
+      "id": "cccs_https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-grafana-av26-1303",
+      "source": "cyber_canada",
+      "sourceLabel": "Centre cyber Canada",
+      "title": "Bulletin de sécurité Grafana (AV26-1303)",
+      "simpleSummary": "Un pirate peut lancer des commandes à distance sur Grafana sans autorisation, et potentiellement prendre le contrôle du système.",
+      "whatToDo": [
+        "Installez la mise à jour officielle en priorité absolue.",
+        "Vérifiez si ce service est exposé directement sur Internet et limitez son accès (pare-feu / VPN).",
+        "Surveillez les connexions ou programmes inhabituels lancés sur la machine."
+      ],
+      "technicalDetails": "Numéro de série : AV26-1303 Date : 24 décembre 2026 En date du 22 décembre 2026, Grafana est touché par des vulnérabilités dans les produits suivants : Grafana Enterprise Versions antérieures à la version 12.4.18 Versions antérieures à la version 13.0.16 Versions antérieures à la version 13.1.13 Versions antérieures à la version 13.2.9 Versions antérieures à la version 13.3.4 Versions antérieures à la version 13.4.1 Grafana OSS Versions antérieures à la version 12.4.18 Versions antérieures à la version 13.0.16 Versions antérieures à la version 13.1.13 Versions antérieures à la version 13.2.9 Versions antérieures à la version 13.3.4 Versions antérieures à la version 13.4.1 Le Centre pour la cybersécurité encourage les utilisateurs et les administrateurs à consulter les liens fournis et à installer les mises à jour nécessaires, dès qu'elles sont disponibles. RCE in SQL Expressions via Memory Corruption (en anglais seulement) Grafana Security Advisories (en anglais seulement)",
+      "severity": "high",
+      "activelyExploited": false,
+      "isSalesforce": false,
+      "product": "Grafana",
+      "publishedAt": "2026-12-24T15:40:18.000Z",
+      "url": "https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-grafana-av26-1303"
+    },
+    {
+      "id": "cccs_https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-tanium-av26-1302",
+      "source": "cyber_canada",
+      "sourceLabel": "Centre cyber Canada",
+      "title": "Bulletin de sécurité Tanium (AV26-1302)",
+      "simpleSummary": "Une faille de sécurité a été découverte sur Tanium. Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si Tanium est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "Numéro de série : AV26-1302 Date : 24 décembre 2026 En date du 21 décembre 2026, Tanium est touché par des vulnérabilités dans les produits suivants : Cloud Workloads Versions antérieures à la version 1.0.791 Endpoint Configuration Toolset Solution Versions antérieures à la version 1.59.57 Versions antérieures à la version 1.71.25 Versions antérieures à la version 1.71.35 Versions antérieures à la version 1.83.17 Enforce Versions antérieures à la version 2.10.812 Versions antérieures à la version 3.0.414 Versions antérieures à la version 3.1.404 Patch Versions antérieures à la version 3.34.638 Reveal Versions antérieures à la version 2.5.179 Versions antérieures à la version 2.6.152 Tanium Server Versions antérieures à la version 7.8.2.1296 Versions antérieures à la version 7.8.4.1431 Versions antérieures à la version 7.9.3.5294 TanOS Versions antérieures à la version 1.8.6.0224 Versions antérieures à la version 1.9.0.0130 Versions antérieures à la version 1.9.1.0271 Threat Response Versions antérieures à la version 4.12.363 Versions antérieures à la version 4.17.344 Comply Versions antérieures à la version 2.24.175 Versions antérieures à la version 2.38.265 Versions antérieures à la version 2.40.337 Versions antérieures à la version 2.41.68 Enforce Client Extension (enforce-cx) Versions antérieures à la version 2.19.2340 Versions antérieures à la version 2.20.2124 Versions antérieures à la version 2.22.15 Le Centre pour la cybersécurité encourage les utilisateurs et les administrateurs à consulter le lien fourni et à installer les mises à jour nécessaires, dès qu'elles sont disponibles. All Advisories - Tanium Security Advisories (en anglais seulement)",
+      "severity": "high",
+      "activelyExploited": false,
+      "isSalesforce": false,
+      "product": "Tanium",
+      "publishedAt": "2026-12-24T15:30:21.000Z",
+      "url": "https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-tanium-av26-1302"
+    },
+    {
+      "id": "cccs_https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-mongodb-av26-1301",
+      "source": "cyber_canada",
+      "sourceLabel": "Centre cyber Canada",
+      "title": "Bulletin de sécurité MongoDB (AV26-1301)",
+      "cveId": "CVE-2026-155101",
+      "simpleSummary": "Des informations confidentielles stockées ou traitées par MongoDB pourraient être lues par quelqu'un qui n'y a pas droit.",
+      "whatToDo": [
+        "Appliquez la mise à jour pour fermer la fuite.",
+        "Changez les mots de passe ou clés API si des secrets ont pu être exposés."
+      ],
+      "technicalDetails": "Numéro de série : AV26-1301 Date : 23 décembre 2026 En date du 22 décembre 2026, MongoDB est touché par une vulnérabilité dans le produit suivant : Ops Manager Versions antérieures jusqu'à la version 8.0.29 Versions antérieures jusqu'à la version 9.0.3 Le Centre pour la cybersécurité encourage les utilisateurs et les administrateurs à consulter les liens fournis et à installer les mises à jour nécessaires, dès qu'elles sont disponibles. Security Related : Common Vulnerabilities and Exposures (CVEs) (en anglais seulement) CVE Record Information - CVE-2026-155101 (en anglais seulement) Alerts | MongoDB (en anglais seulement)",
+      "severity": "high",
+      "activelyExploited": false,
+      "isSalesforce": false,
+      "product": "MongoDB",
+      "publishedAt": "2026-12-23T19:33:51.000Z",
+      "url": "https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-mongodb-av26-1301"
+    },
+    {
+      "id": "cccs_https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-adobe-av26-1300",
+      "source": "cyber_canada",
+      "sourceLabel": "Centre cyber Canada",
+      "title": "Bulletin de sécurité Adobe (AV26-1300)",
+      "simpleSummary": "Une faille de sécurité a été découverte sur Adobe. Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si Adobe est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "Numéro de série : AV26-1300 Date : 23 décembre 2026 En date du 22 décembre 2026, Adobe est touché par une vulnérabilité dans les produits suivants : Adobe Experience Manager 6.5 Versions antérieures jusqu'à la version Service Pack 26 Hotfix for GRANITE -77606 Adobe Experience Manager 6.5 LTS Versions antérieures jusqu'à la version Service Pack 3 Hotfix for GRANITE -77606; Versions antérieures jusqu'à la version Service Pack 2 Hotfix for GRANITE -77606 Versions antérieures jusqu'à la version Service Pack 1 Hotfix for GRANITE -77606 Adobe DNG Software Development Kit (SDK) Versions antérieures jusqu'à la version 1.7.1 build 2835 AEM 6.5 LTS Forms OSGi Versions antérieures jusqu'à la version LTS SP3 HF (AEMForms-6.1.298) AEM 6.5 Forms OSGi Versions antérieures jusqu'à la version 6.5.26.0 AEM Forms Cloud Service Versions antérieures jusqu'à la version 2026.10.0 Adobe Photoshop 2027 Versions antérieures jusqu'à la version 28.1 Adobe Photoshop 2026 Versions antérieures jusqu'à la version 27.11.2 Le Centre pour la cybersécurité encourage les utilisateurs et les administrateurs à consulter les liens fournis et à installer les mises à jour nécessaires, dès qu'elles sont disponibles. Security update available for Adobe Experience Manager | APSB26-199 (en anglais seulement) Adobe Security Bulletins and Advisories (en anglais seulement)",
+      "severity": "high",
+      "activelyExploited": false,
+      "isSalesforce": false,
+      "product": "Adobe",
+      "publishedAt": "2026-12-23T15:53:37.000Z",
+      "url": "https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-adobe-av26-1300"
+    },
+    {
+      "id": "cccs_https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-php-group-av26-1299",
+      "source": "cyber_canada",
+      "sourceLabel": "Centre cyber Canada",
+      "title": "Bulletin de sécurité PHP Group (AV26-1299)",
+      "simpleSummary": "Une faille de sécurité a été découverte sur PHP Group. Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si PHP Group est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "Numéro de série : AV26-1299 Date : 23 décembre 2026 En date du 17 décembre 2026, PHP Group est touché par une vulnérabilité dans le produit suivant : PHP Versions antérieures à la version 8.2.37 Versions antérieures à la version 8.3.38 Versions antérieures à la version 8.4.29 Versions antérieures à la version 8.5.14 Versions antérieures à la version 8.6.1 Le Centre pour la cybersécurité encourage les utilisateurs et les administrateurs à consulter le lien fourni et à installer les mises à jour nécessaires, dès qu'elles sont disponibles. PHP Security Advisories (en anglais seulement) PHP Security Releases (en anglais seulement)",
+      "severity": "high",
+      "activelyExploited": false,
+      "isSalesforce": false,
+      "product": "PHP Group",
+      "publishedAt": "2026-12-23T15:41:39.000Z",
+      "url": "https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-php-group-av26-1299"
+    },
+    {
+      "id": "cccs_https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-hpe-av26-1298",
+      "source": "cyber_canada",
+      "sourceLabel": "Centre cyber Canada",
+      "title": "Bulletin de sécurité HPE (AV26-1298)",
+      "simpleSummary": "Un attaquant peut entrer dans HPE sans connaître le mot de passe ni avoir le droit d'accès.",
+      "whatToDo": [
+        "Appliquez le correctif immédiatement.",
+        "Activez la double authentification (MFA) partout où c’est possible.",
+        "Vérifiez l’historique des connexions récentes pour repérer un accès inconnu."
+      ],
+      "technicalDetails": "Numéro de série : AV26-1298 Date : 23 décembre 2026 En date du 18 décembre 2026, Hewlett Packard Enterprise (HPE) est touché par une vulnérabilité dans le produit suivant : HPE Integrated Lights-Out Versions antérieures jusqu'à la version 1.25.02 Versions antérieures jusqu'à la version 1.79 Versions antérieures jusqu'à la version 3.22 Le Centre pour la cybersécurité encourage les utilisateurs et les administrateurs à consulter les liens fournis et à installer les mises à jour nécessaires, dès qu'elles sont disponibles. HPESBHF05205 rev.1 - HPE Integrated Lights-Out 6 (iLO 6), and HPE Integrated Lights-Out 5 (iLO 5) Using IPMI, Authentication Bypass Vulnerability (en anglais seulement) HPE Security Bulletin Library (en anglais seulement)",
+      "severity": "high",
+      "activelyExploited": false,
+      "isSalesforce": false,
+      "product": "HPE",
+      "publishedAt": "2026-12-23T15:32:54.000Z",
+      "url": "https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-hpe-av26-1298"
+    },
+    {
+      "id": "cccs_https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-teamviewer-av26-1297",
+      "source": "cyber_canada",
+      "sourceLabel": "Centre cyber Canada",
+      "title": "Bulletin de sécurité TeamViewer (AV26-1297)",
+      "simpleSummary": "Une faille de sécurité a été découverte sur TeamViewer. Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si TeamViewer est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "Numéro de série : AV26-1297 Date : 23 décembre 2026 En date du 22 décembre 2026, TeamViewer est touché par des vulnérabilités dans les produits suivants : TeamViewer Full Client (Linux) Versions antérieures à la version 15.85.6 Versions antérieures à la version 14.7.48901 Versions antérieures à la version 13.2.154041 TeamViewer Host (Linux) Versions antérieures à la version 15.85.6 Versions antérieures à la version 14.7.48901 Versions antérieures à la version 13.2.154041 TeamViewer Full Client (Windows) Versions antérieures à la version 15.64.14 TeamViewer Host (Windows) Versions antérieures à la version 15.64.14 Le Centre pour la cybersécurité encourage les utilisateurs et les administrateurs à consulter les liens fournis et à installer les mises à jour nécessaires, dès qu'elles sont disponibles. Security Update for Vulnerabilities in TeamViewer Clients (en anglais seulement) Security bulletins | TeamViewer (en anglais seulement)",
+      "severity": "high",
+      "activelyExploited": false,
+      "isSalesforce": false,
+      "product": "TeamViewer",
+      "publishedAt": "2026-12-23T12:59:17.000Z",
+      "url": "https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-teamviewer-av26-1297"
     },
     {
       "id": "kev_CVE-2026-156442",
@@ -157,6 +472,104 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980"
     },
     {
+      "id": "cccs_https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-webmin-av26-1296",
+      "source": "cyber_canada",
+      "sourceLabel": "Centre cyber Canada",
+      "title": "Bulletin de sécurité Webmin (AV26-1296)",
+      "simpleSummary": "Une faille de sécurité a été découverte sur Webmin. Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si Webmin est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "Numéro de série : AV26-1296 Date : 22 décembre 2026 En date du 21 décembre 2026, webmin est touché par une vulnérabilité dans les produits suivants : webmin Versions antérieures jusqu'à la version 2.680 Usermin Versions antérieures jusqu'à la version 2.580 Le Centre pour la cybersécurité encourage les utilisateurs et les administrateurs à consulter les liens fournis et à installer les mises à jour nécessaires, dès qu'elles sont disponibles. Webmin 2.680 and Usermin 2.580 released (en anglais seulement) Webmin versions released (en anglais seulement)",
+      "severity": "high",
+      "activelyExploited": false,
+      "isSalesforce": false,
+      "product": "Webmin",
+      "publishedAt": "2026-12-22T19:39:13.000Z",
+      "url": "https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-webmin-av26-1296"
+    },
+    {
+      "id": "cccs_https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-servicenow-av26-1285",
+      "source": "cyber_canada",
+      "sourceLabel": "Centre cyber Canada",
+      "title": "Bulletin de sécurité ServiceNow (AV26-1285)",
+      "cveId": "CVE-2026-138442",
+      "simpleSummary": "Une faille de sécurité a été découverte sur ServiceNow. Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si ServiceNow est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "Numéro de série : AV26-1285 Date : 18 décembre 2026 Mise à jour : 22 décembre 2026 En date du 17 décembre 2026, ServiceNow est touché par des vulnérabilités dans le produit suivant : ServiceNow AI Platform Versions antérieures à la version Australia Patch 5a W46 Versions antérieures à la version Australia Patch 5b W46 Versions antérieures à la version Australia Patch 5c Versions antérieures à la version Australia Patch 6 W46 Versions antérieures à la version Australia Patch 6m W46 Versions antérieures à la version Australia Patch 7 W46 Versions antérieures à la version Australia Patch 8 W46 Versions antérieures à la version Australia Patch 9 Versions antérieures à la version Brazil Patch 2m Versions antérieures à la version Brazil Patch 2 W46 Versions antérieures à la version Zurich Patch 12 W46 Versions antérieures à la version Zurich Patch 12a W46 Versions antérieures à la version Zurich Patch 12m W46 Versions antérieures à la version Zurich Patch 13 W46 Des rapports en sources ouvertes indiquent que la vulnérabilité CVE-2026-138442 est exploitée dans la nature. Mise à jour 1 Le Cybersecurity and Infrastructure Security Agency (CISA) a ajouté la vulnérabilité CVE-2026-138442 à son catalogue de vulnérabilités exploitées connues (KEV) le 22 décembre 2026. Le Centre pour la cybersécurité encourage les utilisateurs et les administrateurs à consulter les liens fournis et à installer les mises à jour nécessaires, dès qu'elles sont disponibles. [ Security Advisory] December 2026 CVE Advisory Notification (en anglais seulement) ServiceNow security advisories (en anglais seulement) CISA KEV: CVE-2026-138442 (en anglais seulement)",
+      "severity": "high",
+      "activelyExploited": false,
+      "isSalesforce": false,
+      "product": "ServiceNow",
+      "publishedAt": "2026-12-22T19:32:43.000Z",
+      "url": "https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-servicenow-av26-1285"
+    },
+    {
+      "id": "cccs_https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-apple-av26-1294",
+      "source": "cyber_canada",
+      "sourceLabel": "Centre cyber Canada",
+      "title": "Bulletin de sécurité Apple (AV26-1294) – Mise à jour 1",
+      "cveId": "CVE-2026-145459",
+      "simpleSummary": "Une faille de sécurité a été découverte sur Apple. Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si Apple est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "Numéro de série : AV26-1294 Date : 22 décembre 2026 En date du 21 décembre 2026, Apple est touché par des vulnérabilités dans les produits suivants : IOS et iPadOS Versions antérieures à la version 27.3.1 iPadOS 2 Versions antérieures à la version 6.7.5 IOS et iPadOS Versions antérieures à la version 18.7.13 iPadOS Versions antérieures à la version 17.7.12 macOS Golden Gate Versions antérieures à la version 27.3.1 macOS Tahoe Versions antérieures à la version 26.7.5 macOS Sequoia Versions antérieures à la version 15.8.5 macOS Sonoma 1 Versions antérieures à la version 4.8.10 tvOS Versions antérieures à la version 27.3.1 watchOS Versions antérieures à la version 27.3.1 watchOS Versions antérieures à la version 26.6.2 visionOS Versions antérieures à la version 27.3.1 Safari Versions antérieures à la version 27.3.1 HomeView Software Versions antérieures à la version 27.3.1 HomePod Software Versions antérieures à la version 27.3.1 Apple indique que la vulnérabilité CVE-2026-145459 est exploitée dans la nature. Mise à jour 1 Le Cybersecurity and Infrastructure Security Agency (CISA) a ajouté les vulnérabilités CVE-2026-145459 à son catalogue de vulnérabilités exploitées connues (KEV) le 22 décembre 2026. Le Centre pour la cybersécurité encourage les utilisateurs et les administrateurs à consulter le lien fourni et à installer les mises à jour nécessaires, dès qu'elles sont disponibles. Apple security releases (en anglais seulement) CISA KEV: CVE-2026-145459 (en anglais seulement)",
+      "severity": "high",
+      "activelyExploited": false,
+      "isSalesforce": false,
+      "product": "Apple",
+      "publishedAt": "2026-12-22T18:42:39.000Z",
+      "url": "https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-apple-av26-1294"
+    },
+    {
+      "id": "cccs_https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-samba-av26-1295",
+      "source": "cyber_canada",
+      "sourceLabel": "Centre cyber Canada",
+      "title": "Bulletin de sécurité Samba (AV26-1295)",
+      "cveId": "CVE-2026-125632",
+      "simpleSummary": "Une faille de sécurité a été découverte sur Samba. Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si Samba est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "Numéro de série : AV26-1295 Date : 22 décembre 2026 En date du 22 décembre 2026, Samba est touché par une vulnérabilité dans le produit suivant : Samba Versions antérieures à la version 4.25.4 Versions antérieures à la version 4.24.11 Versions antérieures à la version 4.23.15 Versions antérieures à la version 4.22 Le Centre pour la cybersécurité encourage les utilisateurs et les administrateurs à consulter les liens fournis et à installer les mises à jour nécessaires, dès qu'elles sont disponibles. CVE-2026-125632 - Red Hat Customer Portal (en anglais seulement) Samba CVE-2026-125632.html (en anglais seulement) Samba Security Releases (en anglais seulement)",
+      "severity": "high",
+      "activelyExploited": false,
+      "isSalesforce": false,
+      "product": "Samba",
+      "publishedAt": "2026-12-22T16:30:39.000Z",
+      "url": "https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-samba-av26-1295"
+    },
+    {
+      "id": "cccs_https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-trellix-av26-1293",
+      "source": "cyber_canada",
+      "sourceLabel": "Centre cyber Canada",
+      "title": "Bulletin de sécurité Trellix (AV26-1293)",
+      "simpleSummary": "Une faille de sécurité a été découverte sur Trellix. Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si Trellix est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "Numéro de série : AV26-1293 Date : 22 décembre 2026 En date du 14 décembre 2026, Trellix est touché par des vulnérabilités dans les produits suivants : Trellix HX Primary Versions antérieures à la version 10.0.5 Versions antérieures à la version 5.3.3 Trellix HX-DMZ Versions antérieures à la version 10.0.5 Trellix indique qu'une vulnérabilité affectant Trellix HX est exploitée dans la nature. Le Centre pour la cybersécurité encourage les utilisateurs et les administrateurs à consulter les liens fournis et à installer les mises à jour nécessaires, dès qu'elles sont disponibles. Security Update for Trellix HX Appliances (en anglais seulement) Trellix Trust Centre (en anglais seulement)",
+      "severity": "high",
+      "activelyExploited": false,
+      "isSalesforce": false,
+      "product": "Trellix",
+      "publishedAt": "2026-12-22T14:17:38.000Z",
+      "url": "https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-trellix-av26-1293"
+    },
+    {
       "id": "kev_CVE-2026-138442",
       "source": "cisa_kev",
       "sourceLabel": "CISA KEV (Attaquée)",
@@ -197,6 +610,63 @@
       "product": "Apple iOS and iPadOS",
       "publishedAt": "2026-12-22T00:00:00.000Z",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
+    },
+    {
+      "id": "cccs_https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-connectwise-av26-1292",
+      "source": "cyber_canada",
+      "sourceLabel": "Centre cyber Canada",
+      "title": "Bulletin de sécurité ConnectWise (AV26-1292)",
+      "simpleSummary": "Une faille de sécurité a été découverte sur ConnectWise. Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si ConnectWise est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "Numéro de série : AV26-1292 Date : 21 décembre 2026 En date du 19 décembre 2026, ConnectWise est touché par une vulnérabilité dans les produits suivants : R1Soft Server Backup Manager Versions antérieures à la version 6.18.8.275 R1Soft Linux Server Backup Agent Versions antérieures à la version 6.18.8.275 R1Soft Windows Server Backup Agent Versions antérieures à la version 6.18.8.274 Continuity Backup Linux Server Backup Agent Versions antérieures à la version 6.18.8.275 Continuity Backup Windows Server Backup Agent Versions antérieures à la version 6.18.8.274 Le Centre pour la cybersécurité encourage les utilisateurs et les administrateurs à consulter les liens fournis et à installer les mises à jour nécessaires, dès qu'elles sont disponibles. ConnectWise R1Soft and Continuity Backup 6.18.8 Security fix (en anglais seulement) ConnectWise - Security Bulletins (en anglais seulement)",
+      "severity": "high",
+      "activelyExploited": false,
+      "isSalesforce": false,
+      "product": "ConnectWise",
+      "publishedAt": "2026-12-21T16:08:20.000Z",
+      "url": "https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-connectwise-av26-1292"
+    },
+    {
+      "id": "cccs_https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-red-hat-av26-1291",
+      "source": "cyber_canada",
+      "sourceLabel": "Centre cyber Canada",
+      "title": "Bulletin de sécurité Red Hat (AV26-1291)",
+      "simpleSummary": "Une faille de sécurité a été découverte sur Red Hat. Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si Red Hat est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "Numéro de série : AV26-1291 Date : 21 décembre 2026 En date du 18 décembre 2026, Red Hat est touché par des vulnérabilités dans les produits suivants : AWS Load Balancer Operator Toutes les versions Migration Toolkit for Virtualization 2.12 Version 1797503523 Migration Toolkit for Virtualization 5.0 Version 1797360215 Red Hat Certificate System 10 / 11 / 9 / 10 / 6 / 7 / 8 Toutes les versions bpfman Operator Toutes les versions Le Centre pour la cybersécurité encourage les utilisateurs et les administrateurs à consulter le lien fourni et à installer les mises à jour nécessaires, dès qu'elles sont disponibles. Red Hat Security Advisories (en anglais seulement)",
+      "severity": "high",
+      "activelyExploited": false,
+      "isSalesforce": false,
+      "product": "Red Hat",
+      "publishedAt": "2026-12-21T14:46:21.000Z",
+      "url": "https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-red-hat-av26-1291"
+    },
+    {
+      "id": "cccs_https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-ibm-av26-1290",
+      "source": "cyber_canada",
+      "sourceLabel": "Centre cyber Canada",
+      "title": "Bulletin de sécurité IBM (AV26-1290)",
+      "simpleSummary": "Une faille de sécurité a été découverte sur IBM. Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
+      "whatToDo": [
+        "Vérifiez si IBM est utilisé sur vos appareils ou serveurs.",
+        "Installez la mise à jour officielle proposée par l’éditeur.",
+        "Faites-le en priorité et surveillez les journaux d’accès."
+      ],
+      "technicalDetails": "Numéro de série : AV26-1290 Date : 21 décembre 2026 En date du 17 décembre 2026, IBM est touché par des vulnérabilités dans les produits suivants : SDK, Java Technology Edition Versions antérieures jusqu'à la version 7.1.5.33 Versions antérieures jusqu'à la version 8.0.8.75 WebSphere Extreme Scale Versions antérieures jusqu'à la version 8.6.2.2 Le Centre pour la cybersécurité encourage les utilisateurs et les administrateurs à consulter les liens fournis et à installer les mises à jour nécessaires. Security Bulletin : Multiple vulnerabilities affect IBM SDK, Java Technology Edition (en anglais seulement) Security Bulletin : IBM WebSphere eXtremes Scale Liberty deployment is affected by multiple CVEs (en anglais seulement) IBM Product Security Incident Response (en anglais seulement)",
+      "severity": "high",
+      "activelyExploited": false,
+      "isSalesforce": false,
+      "product": "IBM",
+      "publishedAt": "2026-12-21T14:14:09.000Z",
+      "url": "https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-ibm-av26-1290"
     },
     {
       "id": "nvd_cve_CVE-2026-108370",
@@ -843,88 +1313,6 @@
       "product": "Drupal Core",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
-    },
-    {
-      "id": "kev_CVE-2026-133146",
-      "source": "cisa_kev",
-      "sourceLabel": "CISA KEV (Attaquée)",
-      "title": "CVE-2026-133146 · Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-      "cveId": "CVE-2026-133146",
-      "simpleSummary": "Cette faille est déjà attaquée activement sur Internet. Une faille de sécurité a été découverte sur Ping Identity PingAM. Si elle n'est pas corrigée, elle peut exposer vos appareils ou vos données.",
-      "whatToDo": [
-        "Action officielle recommandée : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "Vérifiez si Ping Identity PingAM est utilisé sur vos appareils ou serveurs.",
-        "Installez la mise à jour officielle proposée par l’éditeur.",
-        "Faites-le en priorité et surveillez les journaux d’accès."
-      ],
-      "technicalDetails": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
-      "severity": "critical",
-      "activelyExploited": true,
-      "isSalesforce": false,
-      "product": "Ping Identity PingAM",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
-    },
-    {
-      "id": "kev_CVE-2022-32793",
-      "source": "cisa_kev",
-      "sourceLabel": "CISA KEV (Attaquée)",
-      "title": "CVE-2022-32793 · Apple Multiple Products Out-of-Bounds Write Vulnerability",
-      "cveId": "CVE-2022-32793",
-      "simpleSummary": "Attention : cette faille est déjà utilisée par des pirates en ce moment. Une erreur interne dans la façon dont Apple Multiple Products gère sa mémoire peut être exploitée pour faire planter le programme ou exécuter du code pirate.",
-      "whatToDo": [
-        "Action officielle recommandée : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "Mettez à jour le logiciel ou le système vers la dernière version.",
-        "Redémarrez l’application ou l’appareil après la mise à jour."
-      ],
-      "technicalDetails": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
-      "severity": "critical",
-      "activelyExploited": true,
-      "isSalesforce": false,
-      "product": "Apple Multiple Products",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
-    },
-    {
-      "id": "kev_CVE-2022-26771",
-      "source": "cisa_kev",
-      "sourceLabel": "CISA KEV (Attaquée)",
-      "title": "CVE-2022-26771 · Apple Multiple Products Out-of-Bounds Write Vulnerability",
-      "cveId": "CVE-2022-26771",
-      "simpleSummary": "Attention : cette faille est déjà utilisée par des pirates en ce moment. Un pirate peut lancer des commandes à distance sur Apple Multiple Products sans autorisation, et potentiellement prendre le contrôle du système.",
-      "whatToDo": [
-        "Action officielle recommandée : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "Installez la mise à jour officielle en priorité absolue.",
-        "Vérifiez si ce service est exposé directement sur Internet et limitez son accès (pare-feu / VPN).",
-        "Surveillez les connexions ou programmes inhabituels lancés sur la machine."
-      ],
-      "technicalDetails": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
-      "severity": "critical",
-      "activelyExploited": true,
-      "isSalesforce": false,
-      "product": "Apple Multiple Products",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
-    },
-    {
-      "id": "kev_CVE-2024-3157",
-      "source": "cisa_kev",
-      "sourceLabel": "CISA KEV (Attaquée)",
-      "title": "CVE-2024-3157 · Google Chromium Out-of-Bounds Write Vulnerability",
-      "cveId": "CVE-2024-3157",
-      "simpleSummary": "Attention : cette faille est déjà utilisée par des pirates en ce moment. Une erreur interne dans la façon dont Google Chromium gère sa mémoire peut être exploitée pour faire planter le programme ou exécuter du code pirate.",
-      "whatToDo": [
-        "Action officielle recommandée : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "Mettez à jour le logiciel ou le système vers la dernière version.",
-        "Redémarrez l’application ou l’appareil après la mise à jour."
-      ],
-      "technicalDetails": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
-      "severity": "critical",
-      "activelyExploited": true,
-      "isSalesforce": false,
-      "product": "Google Chromium",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
     },
     {
       "id": "certfr_https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/",

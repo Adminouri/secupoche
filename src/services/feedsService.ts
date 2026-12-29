@@ -297,6 +297,57 @@ export async function fetchCertFr(): Promise<SecurityAlert[]> {
   return combined;
 }
 
+export async function fetchCyberCanada(): Promise<SecurityAlert[]> {
+  const res = await fetchWithTimeout(
+    'https://www.cyber.gc.ca/api/cccs/atom/v1/get?feed=alerts_advisories&lang=fr',
+    12000
+  );
+  if (!res.ok) throw new Error(`Centre cyber Canada HTTP ${res.status}`);
+  const xml = await res.text();
+  const parsed = parseRssOrAtomXml(xml, 20);
+  if (parsed.length === 0) throw new Error('Centre cyber Canada vide');
+
+  return parsed.map((item) => {
+    const combined = `${item.title} ${item.description}`;
+    const isSalesforce = SALESFORCE_REGEX.test(combined);
+    const isAlert = /\(AL\d{2}-/i.test(item.title) || /alerte/i.test(item.title);
+    const severity: SeverityLevel = isAlert ? 'critical' : 'high';
+    const cveMatch = combined.match(/CVE-\d{4}-\d{4,7}/i);
+    const product = item.title
+      .replace(/^\[[^\]]+\]\s*/g, '')
+      .replace(/^Bulletin de sécurité\s+/i, '')
+      .replace(/^Avis de sécurité\s+/i, '')
+      .replace(/\s*\((?:AV|AL)\d{2}-\d+\).*$/i, '')
+      .trim() || 'Logiciel visé';
+
+    const explained = explainVulnerabilitySimply({
+      title: item.title,
+      description: item.description,
+      product,
+      activelyExploited: isAlert,
+      isSalesforce,
+      severity,
+    });
+
+    return {
+      id: `cccs_${item.id}`,
+      source: 'cyber_canada',
+      sourceLabel: isAlert ? 'Centre cyber Canada (Alerte)' : 'Centre cyber Canada',
+      title: item.title,
+      cveId: cveMatch?.[0]?.toUpperCase(),
+      simpleSummary: explained.simpleSummary,
+      whatToDo: explained.whatToDo,
+      technicalDetails: item.description,
+      severity,
+      activelyExploited: isAlert,
+      isSalesforce,
+      product,
+      publishedAt: item.publishedAt,
+      url: item.link || 'https://www.cyber.gc.ca/fr/alertes-avis',
+    };
+  });
+}
+
 export async function fetchCustomRssFeed(feed: CustomRssFeed): Promise<SecurityAlert[]> {
   const res = await fetchWithTimeout(feed.url, 10000);
   if (!res.ok) throw new Error(`${feed.name} HTTP ${res.status}`);
@@ -413,12 +464,13 @@ async function fetchWebSnapshot(settings: AppSettings): Promise<{
     if (a.source === 'salesforce_trust') return settings.sources.salesforce_trust;
     if (a.source === 'salesforce_cve') return settings.sources.salesforce_cve;
     if (a.source === 'cert_fr') return settings.sources.cert_fr;
+    if (a.source === 'cyber_canada') return settings.sources.cyber_canada;
     if (a.source === 'nvd_cve') return settings.sources.nvd_cve;
     return true;
   });
   const succeededSources: string[] = Array.isArray(data?.succeededSources)
     ? data.succeededSources
-    : ['CISA KEV', 'Salesforce', 'CERT-FR', 'NVD'];
+    : ['Centre cyber Canada', 'CISA KEV', 'Salesforce', 'CERT-FR', 'NVD'];
   return { alerts: filtered, succeededSources };
 }
 
@@ -429,7 +481,13 @@ export async function syncAllFeeds(settings: AppSettings): Promise<SyncReport> {
 
   const mergeAlerts = (list: SecurityAlert[]) => {
     for (const alert of list) {
-      const dedupKey = alert.cveId ? `cve_${alert.cveId}` : alert.id;
+      // Keep Canadian Cyber Centre & CERT-FR advisories distinct so regional filters always show them
+      const dedupKey =
+        alert.source === 'cyber_canada' || alert.source === 'cert_fr'
+          ? alert.id
+          : alert.cveId
+            ? `cve_${alert.cveId}`
+            : alert.id;
       const existing = mergedMap.get(dedupKey);
       if (!existing) {
         mergedMap.set(dedupKey, alert);
@@ -500,6 +558,9 @@ export async function syncAllFeeds(settings: AppSettings): Promise<SyncReport> {
 
   const tasks: Array<{ name: string; promise: Promise<SecurityAlert[]> }> = [];
 
+  if (settings.sources.cyber_canada) {
+    tasks.push({ name: 'Centre cyber Canada', promise: fetchCyberCanada() });
+  }
   if (settings.sources.cisa_kev) {
     tasks.push({ name: 'CISA KEV', promise: fetchCisaKev() });
   }

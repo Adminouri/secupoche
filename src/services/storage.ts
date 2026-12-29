@@ -28,6 +28,7 @@ export const DEFAULT_SETTINGS: AppSettings = {
     salesforce_trust: true,
     salesforce_cve: true,
     cert_fr: true,
+    cyber_canada: true,
   },
   customFeeds: [],
   simpleModeDefault: true,

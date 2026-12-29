@@ -6,6 +6,7 @@ export type FeedSourceId =
   | 'salesforce_trust'
   | 'salesforce_cve'
   | 'cert_fr'
+  | 'cyber_canada'
   | 'custom_rss';
 
 export interface SecurityAlert {
@@ -49,6 +50,7 @@ export interface SourceToggles {
   salesforce_trust: boolean;
   salesforce_cve: boolean;
   cert_fr: boolean;
+  cyber_canada: boolean;
 }
 
 export type NotificationThreshold = 'critical' | 'high' | 'all';
